@@ -1,0 +1,76 @@
+---
+name: "plJAI514"
+id: "pmid-39317847/PLASMID-plJAI514"
+description: "derivative of pYJP066 - has oriT added and modified scars"
+data_source: "Zenodo 10.5281/zenodo.13247698"
+pubmed_id: "39317847"
+doi: "10.1038/s41589-024-01730-1"
+file: "plJAI514.gb"
+locus: "g514_pWphi-Cin-p"
+length_bp: 3395
+topology: "circular"
+molecule_type: "DNA"
+organism: "synthetic DNA construct"
+sequence_sha256: "c32124e4beed635bf27f5c7826fa603b7d0e5d6ed96c68ccb274cf4ba7d43390"
+feature_count: 54
+part_ids:
+  - "pmid-39317847/CDS-003"
+  - "pmid-39317847/CDS-019"
+  - "pmid-39317847/CDS-033"
+  - "pmid-39317847/OTHER-002"
+  - "pmid-39317847/OTHER-008"
+  - "pmid-39317847/OTHER-016"
+  - "pmid-39317847/OTHER-023"
+  - "pmid-39317847/OTHER-026"
+  - "pmid-39317847/OTHER-031"
+  - "pmid-39317847/OTHER-035"
+  - "pmid-39317847/OTHER-040"
+  - "pmid-39317847/OTHER-041"
+  - "pmid-39317847/OTHER-057"
+  - "pmid-39317847/OTHER-061"
+  - "pmid-39317847/PROMOTER-010"
+  - "pmid-39317847/PROMOTER-024"
+  - "pmid-39317847/RBS-001"
+  - "pmid-39317847/TERMINATOR-007"
+  - "pmid-39317847/TERMINATOR-008"
+  - "pmid-39317847/TERMINATOR-009"
+flags:
+  - "inventory-derived"
+  - "narrative-enrichment-pending"
+---
+
+# plJAI514
+
+Plasmid/construct page generated from `raw/pmid-39317847/inventory/plasmids.json`.
+
+## Provenance
+
+- GenBank file: `raw/pmid-39317847/zenodo-13247698/plJAI514.gb`
+- Zenodo record: `10.5281/zenodo.13247698`
+- Locus: `g514_pWphi-Cin-p`
+- Length: 3395 bp (circular)
+
+## Linked inventory parts
+
+- `pmid-39317847/CDS-003`
+- `pmid-39317847/CDS-019`
+- `pmid-39317847/CDS-033`
+- `pmid-39317847/OTHER-002`
+- `pmid-39317847/OTHER-008`
+- `pmid-39317847/OTHER-016`
+- `pmid-39317847/OTHER-023`
+- `pmid-39317847/OTHER-026`
+- `pmid-39317847/OTHER-031`
+- `pmid-39317847/OTHER-035`
+- `pmid-39317847/OTHER-040`
+- `pmid-39317847/OTHER-041`
+- `pmid-39317847/OTHER-057`
+- `pmid-39317847/OTHER-061`
+- `pmid-39317847/PROMOTER-010`
+- `pmid-39317847/PROMOTER-024`
+- `pmid-39317847/RBS-001`
+- `pmid-39317847/TERMINATOR-007`
+- `pmid-39317847/TERMINATOR-008`
+- `pmid-39317847/TERMINATOR-009`
+
+Strain/subcircuit narrative mapping from supplemental figures/tables is pending.
