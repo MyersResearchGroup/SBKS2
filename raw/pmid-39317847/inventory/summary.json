@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-08T22:48:16.220558+00:00",
+  "source_directory": "raw/pmid-39317847/zenodo-13247698",
+  "plasmid_count": 70,
+  "feature_count": 5120,
+  "unique_sequence_part_count": 261,
+  "parse_error_count": 0,
+  "parse_errors": [],
+  "feature_type_counts": {
+    "misc_feature": 1878,
+    "primer_bind": 1664,
+    "CDS": 300,
+    "promoter": 290,
+    "variation": 228,
+    "terminator": 172,
+    "rep_origin": 136,
+    "gene": 131,
+    "protein_bind": 121,
+    "source": 98,
+    "regulatory": 56,
+    "RBS": 32,
+    "misc_signal": 6,
+    "misc_RNA": 5,
+    "oriT": 3
+  },
+  "resources_tab_hint_counts": {
+    "other": 2273,
+    "promoter": 342,
+    "cds": 300,
+    "terminator": 172,
+    "rbs": 32,
+    "ncrna": 5
+  },
+  "sequence_extraction": {
+    "with_sequence": 5119,
+    "without_sequence": 1
+  }
+}
