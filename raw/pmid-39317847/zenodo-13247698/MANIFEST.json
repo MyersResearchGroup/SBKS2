@@ -1,0 +1,359 @@
+{
+  "zenodo_record_id": "13247698",
+  "zenodo_doi": "10.5281/zenodo.13247698",
+  "downloaded_count": 70,
+  "expected_count": 70,
+  "failures": [],
+  "files": [
+    {
+      "file": "plJAI242.gb",
+      "bytes": 15462,
+      "md5": "d8600eac4772d12f90c9b01689a9ffb4"
+    },
+    {
+      "file": "plJAI477.gb",
+      "bytes": 13389,
+      "md5": "371dce056d2f2993395adcb254472874"
+    },
+    {
+      "file": "plJAI478.gb",
+      "bytes": 13400,
+      "md5": "2e7c7270f7a9908149068795d1ae793a"
+    },
+    {
+      "file": "plJAI483.gb",
+      "bytes": 21509,
+      "md5": "d39e1a15a2b9df59ef808931fc5b010e"
+    },
+    {
+      "file": "plJAI484.gb",
+      "bytes": 21685,
+      "md5": "d4a1c7b25f5c450ddf8e70d87cdf91ed"
+    },
+    {
+      "file": "plJAI485.gb",
+      "bytes": 25863,
+      "md5": "80b5752c859585fd676c8e9aeec2f732"
+    },
+    {
+      "file": "plJAI486.gb",
+      "bytes": 18641,
+      "md5": "249f07f45faa9cf5e82c98ce3ee4746c"
+    },
+    {
+      "file": "plJAI487.gb",
+      "bytes": 24819,
+      "md5": "821e46736445dced1072f14fe7d2a64a"
+    },
+    {
+      "file": "plJAI488.gb",
+      "bytes": 20002,
+      "md5": "bbc9e179f161ba2d5f3ad08657cafaf9"
+    },
+    {
+      "file": "plJAI492.gb",
+      "bytes": 31653,
+      "md5": "71943bcef24b12faafdf697ac09a87b6"
+    },
+    {
+      "file": "plJAI493.gb",
+      "bytes": 15820,
+      "md5": "4c6ae9bdc4cada1d5ea58f2aece115c0"
+    },
+    {
+      "file": "plJAI494.gb",
+      "bytes": 18160,
+      "md5": "74603e0a04c37b934496a568ffe16737"
+    },
+    {
+      "file": "plJAI495.gb",
+      "bytes": 15564,
+      "md5": "1285c898db28812338a4f59f64a26e61"
+    },
+    {
+      "file": "plJAI496.gb",
+      "bytes": 12334,
+      "md5": "f82c0a4faaddc7405e6962839a8bcbe5"
+    },
+    {
+      "file": "plJAI500.gb",
+      "bytes": 17267,
+      "md5": "75379612b11ebe61a87daef4b4108287"
+    },
+    {
+      "file": "plJAI501.gb",
+      "bytes": 17263,
+      "md5": "b93fd61eb41176c32d5346944be943e6"
+    },
+    {
+      "file": "plJAI505.gb",
+      "bytes": 13188,
+      "md5": "2f8dcb874d7feec0034a345e970f3c93"
+    },
+    {
+      "file": "plJAI506.gb",
+      "bytes": 12608,
+      "md5": "b262dd79f7b7b34a498f04f77c5baeec"
+    },
+    {
+      "file": "plJAI508.gb",
+      "bytes": 13099,
+      "md5": "700cd3132592d6c8fad32fe63c022c0e"
+    },
+    {
+      "file": "plJAI509.gb",
+      "bytes": 12848,
+      "md5": "29e12091ec891300dd004e4b36029340"
+    },
+    {
+      "file": "plJAI510.gb",
+      "bytes": 12876,
+      "md5": "4f45b57c1703befb790b7b66fdc7efad"
+    },
+    {
+      "file": "plJAI511.gb",
+      "bytes": 8715,
+      "md5": "f36edb653b968bf1b26e29f32b7ad853"
+    },
+    {
+      "file": "plJAI512.gb",
+      "bytes": 8743,
+      "md5": "94989ec707393a90dd2bd517dd392c6b"
+    },
+    {
+      "file": "plJAI513.gb",
+      "bytes": 11412,
+      "md5": "0376aa80252da96b1de7b0c946f67380"
+    },
+    {
+      "file": "plJAI514.gb",
+      "bytes": 11431,
+      "md5": "4d4279268c716bf4b9d57f9420f00231"
+    },
+    {
+      "file": "plJAI515.gb",
+      "bytes": 11145,
+      "md5": "7b4b7ad4cd5820fd617e75184c708ded"
+    },
+    {
+      "file": "plJAI516.gb",
+      "bytes": 17593,
+      "md5": "01d3b6efc99ed90b333d254eeb298299"
+    },
+    {
+      "file": "plJAI525.gb",
+      "bytes": 16427,
+      "md5": "20a19386797316b71c212b0a59155475"
+    },
+    {
+      "file": "plJAI530.gb",
+      "bytes": 16086,
+      "md5": "bbf320e9ec259e85076d0704c2675834"
+    },
+    {
+      "file": "plJAI531.gb",
+      "bytes": 28575,
+      "md5": "551fbdbaa6927cc09edf49120594b87b"
+    },
+    {
+      "file": "plJAI532.gb",
+      "bytes": 16086,
+      "md5": "74f88673c562e6f9e777ca152b508649"
+    },
+    {
+      "file": "plJAI533.gb",
+      "bytes": 14947,
+      "md5": "577ada9cc4cce902ba0cbc5fc7fd0fc5"
+    },
+    {
+      "file": "plJAI535.gb",
+      "bytes": 21799,
+      "md5": "4cdbae54b899dffb15bf138926647d48"
+    },
+    {
+      "file": "plJAI536.gb",
+      "bytes": 20955,
+      "md5": "de7c2a119a1eab4d9a9164bc7439cc0c"
+    },
+    {
+      "file": "plJAI538.gb",
+      "bytes": 11571,
+      "md5": "06b0e9825382dced0e7e24d799cb473a"
+    },
+    {
+      "file": "plJAI539.gb",
+      "bytes": 10791,
+      "md5": "07a4a45db2f043932f4dcc5323bc3f32"
+    },
+    {
+      "file": "plJAI543.gb",
+      "bytes": 17324,
+      "md5": "1243e932d371d3be11a3589a36de3e07"
+    },
+    {
+      "file": "plJAI544.gb",
+      "bytes": 16649,
+      "md5": "d7add23879e0364e92b49bce4325c9c4"
+    },
+    {
+      "file": "plJAI545.gb",
+      "bytes": 12805,
+      "md5": "773b416161a1bce6301dadbee8d8a2e3"
+    },
+    {
+      "file": "plJAI546.gb",
+      "bytes": 12278,
+      "md5": "150bb528affe34a9db878c008a4d3b4f"
+    },
+    {
+      "file": "plJAI547.gb",
+      "bytes": 15387,
+      "md5": "68f540474ddc68c1bed4c6c49c26171d"
+    },
+    {
+      "file": "plJAI548.gb",
+      "bytes": 13109,
+      "md5": "fc1cc977945202ec30d61ae36371e0f1"
+    },
+    {
+      "file": "plJAI549.gb",
+      "bytes": 12533,
+      "md5": "5b8782648b79997bdbc80b44996cfc69"
+    },
+    {
+      "file": "plJAI550.gb",
+      "bytes": 15689,
+      "md5": "850091510823d0be7cdc40c3a74be9c7"
+    },
+    {
+      "file": "plJAI551.gb",
+      "bytes": 11683,
+      "md5": "4dfdb43dfc6f6aecb9fabfe05cc60978"
+    },
+    {
+      "file": "plJAI558.gb",
+      "bytes": 12632,
+      "md5": "f5c2d6693ecae62895e3b94aff65043c"
+    },
+    {
+      "file": "plJAI561.gb",
+      "bytes": 25604,
+      "md5": "ba970e08be4c3b12b92ad864a298807f"
+    },
+    {
+      "file": "plJAI562.gb",
+      "bytes": 20653,
+      "md5": "a6c32f0d6c365b30c381d45847394c4d"
+    },
+    {
+      "file": "plJAI563.gb",
+      "bytes": 18881,
+      "md5": "50b6b193544d59edd60122d03a94a658"
+    },
+    {
+      "file": "plJAI564.gb",
+      "bytes": 12270,
+      "md5": "3a6007b635590af766b5139132840e21"
+    },
+    {
+      "file": "plJAI565.gb",
+      "bytes": 12706,
+      "md5": "8ded247a8b95ef5491304254a8b09074"
+    },
+    {
+      "file": "plJAI568.gb",
+      "bytes": 10178,
+      "md5": "ca1f352c3bca06f842d54b12cf0bd5eb"
+    },
+    {
+      "file": "plJAI569.gb",
+      "bytes": 10178,
+      "md5": "4984ce54f739321c3974edcfc888e662"
+    },
+    {
+      "file": "plJAI570.gb",
+      "bytes": 9521,
+      "md5": "5df5ce389034252a0bf75700c84cfaad"
+    },
+    {
+      "file": "plJAI571.gb",
+      "bytes": 9864,
+      "md5": "df16cc40baee24c02ecc79ba6b2c1376"
+    },
+    {
+      "file": "plJAI572.gb",
+      "bytes": 8725,
+      "md5": "1b58064767f55141a3191fe418dbad7b"
+    },
+    {
+      "file": "plJAI573.gb",
+      "bytes": 12410,
+      "md5": "931851757bdaa1e8f9518606a234510a"
+    },
+    {
+      "file": "plJAI603.gb",
+      "bytes": 18759,
+      "md5": "02f78ea028aadd73d8850968839341ee"
+    },
+    {
+      "file": "plJAI604.gb",
+      "bytes": 20521,
+      "md5": "2aa8436bb3247b81fa2085ed96fa32d9"
+    },
+    {
+      "file": "plJAI605.gb",
+      "bytes": 20517,
+      "md5": "5a982081773961c3d33aa5477ad8bcd4"
+    },
+    {
+      "file": "plJAI611.gb",
+      "bytes": 20128,
+      "md5": "4070c8c8f364f65831f71f123b7530d6"
+    },
+    {
+      "file": "plJAI612.gb",
+      "bytes": 19799,
+      "md5": "7d6f46e48e937c891a3ddb7585752e9e"
+    },
+    {
+      "file": "plJAI614.gb",
+      "bytes": 17528,
+      "md5": "e27e503e861f03d02affb0af5c869ef3"
+    },
+    {
+      "file": "plJAI615.gb",
+      "bytes": 18412,
+      "md5": "6355dee114f14bf6e3a38579e18560f6"
+    },
+    {
+      "file": "plJAI616.gb",
+      "bytes": 17233,
+      "md5": "b850942e315736a9598334ee3cf1224b"
+    },
+    {
+      "file": "plJAI627.gb",
+      "bytes": 22348,
+      "md5": "24950026875c2d3ca2b72c1feeddc045"
+    },
+    {
+      "file": "plJAI628.gb",
+      "bytes": 19723,
+      "md5": "2d4b273c1e340c118370accf183b1638"
+    },
+    {
+      "file": "plJAI650.gb",
+      "bytes": 23666,
+      "md5": "e7caf169e190c38683fcf66aff140dff"
+    },
+    {
+      "file": "plJAI652.gb",
+      "bytes": 11783,
+      "md5": "c70d8d96170baed1119c8c9be6182e0f"
+    },
+    {
+      "file": "plJAI667.gb",
+      "bytes": 20284,
+      "md5": "cbf47b817ea057b84be7b2a4fde16351"
+    }
+  ]
+}

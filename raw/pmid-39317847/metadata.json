@@ -22,9 +22,12 @@
     "title": "Subcircuit genome files",
     "license": "CC-BY-4.0",
     "expected_file_count": 70,
+    "downloaded_file_count": 70,
     "file_pattern": "plJAI*.gb",
-    "download_status": "pending",
-    "local_directory": "zenodo-13247698"
+    "download_status": "complete",
+    "md5_verified": true,
+    "local_directory": "zenodo-13247698",
+    "manifest": "zenodo-13247698/MANIFEST.json"
   },
   "files": {
     "paper.pdf": {
@@ -42,6 +45,6 @@
   },
   "notes": [
     "Immutable raw sources for the SBKS2 pilot paper. Do not edit these files in place.",
-    "Zenodo GenBank downloads are intentionally deferred to the next step."
+    "Zenodo GenBank files downloaded and MD5-verified against the Zenodo API checksums; see zenodo-13247698/MANIFEST.json."
   ]
 }

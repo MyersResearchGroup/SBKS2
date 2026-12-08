@@ -1,0 +1,234 @@
+LOCUS       g506_circuit-big        5323 bp DNA     circular SYN 09-APR-2024
+DEFINITION  synthetic circular DNA
+ACCESSION   .
+VERSION     .
+KEYWORDS    .
+SOURCE      synthetic DNA construct
+  ORGANISM  synthetic DNA construct
+REFERENCE   1  (bases 1 to 5323)
+  AUTHORS   Jai Padmakumar
+  TITLE     Direct Submission
+  JOURNAL   Exported Aug 7, 2024 from SnapGene 7.2.1
+            https://www.snapgene.com
+FEATURES             Location/Qualifiers
+     source          1..5323
+                     /mol_type="other DNA"
+                     /organism="synthetic DNA construct"
+     primer_bind     126..144
+                     /label=p68
+     primer_bind     142..159
+                     /label=T2S-scrn-BCsubmod-for (62)
+     primer_bind     complement(241..330)
+                     /label=2125
+     primer_bind     complement(245..267)
+                     /label=2117
+     misc_feature    261..267
+                     /label=bsaI
+     misc_feature    268..271
+                     /label=scar N
+     misc_feature    272..361
+                     /label=R0 input
+     promoter        272..361
+                     /label=pCymRC
+     protein_bind    272..299
+                     /label=CuO
+                     /bound_moiety="CymR"
+                     /note="CymR-binding P2 operator sequence from the p-cmt 
+                     operon of Pseudomonas putida (Mullick et al., 2006)"
+     primer_bind     299..388
+                     /label=2126
+     protein_bind    330..357
+                     /label=CuO
+                     /bound_moiety="CymR"
+                     /note="CymR-binding P2 operator sequence from the p-cmt 
+                     operon of Pseudomonas putida (Mullick et al., 2006)"
+     misc_feature    362..437
+                     /label=BydvJ
+     misc_feature    369
+                     /label=cleavage base
+                     /note="ribozyme cleaves after here"
+     misc_feature    438..457
+                     /label=R4 (R5)
+     CDS             458..1294
+                     /codon_start=1
+                     /label=rro
+                     /translation="MKKIRLPEMIDYFRKENGWTMKEFGEKLGKSESAISKWIKGVRSP
+                     MVEDFDKMVNLFNTDPETLMYGASDLSTTLSEINKISSQLEEPRQKVVLNTANNQLDEQ
+                     NQEKKKESKVIPINKIPDDLPPYISRKILENFVMPTNTMEYEADEDMVDVPILGRIAAG
+                     LPLDAVENFDGTRPVPAHFLSSARDYYWLMVDGHSMEPKIPYGAYVLIEAVPDVSDGTI
+                     GAVLFHDDCQATLKKVYHEIDCLRLVSINKEFKDQFATQDNPAAVIGQAVKVEIDL"
+     primer_bind     1254..1272
+                     /label=r1t-3'-for (2109)
+     primer_bind     complement(1254..1272)
+                     /label=r1t-3'-rev (2110)
+     misc_feature    1295..1384
+                     /label=terminator (ECK120029600)
+     primer_bind     complement(1352..1441)
+                     /label=2127
+     primer_bind     complement(1376..1432)
+                     /label=js266
+     misc_feature    1385..1388
+                     /label=scar P
+     promoter        1389..1468
+                     /label=pTP901
+     misc_feature    1389..1403
+                     /label=spacer
+     primer_bind     1405..1474
+                     /label=js265
+     primer_bind     1411..1500
+                     /label=2128
+     misc_feature    1469..1472
+                     /label=scar I
+     misc_feature    join(1473..1479,1480..1551)
+                     /label=RiboJ60
+     misc_feature    1552..1575
+                     /label=R1 (R12)
+     gene            1576..1875
+                     /gene="C"
+                     /label=C
+     CDS             1576..1875
+                     /codon_start=1
+                     /gene="C"
+                     /product="C protein"
+                     /function="immunity repressor"
+                     /label=P2hd
+                     /db_xref="GOA:Q94MG2"
+                     /db_xref="InterPro:IPR001387"
+                     /db_xref="InterPro:IPR010982"
+                     /db_xref="UniProtKB/TrEMBL:Q94MG2"
+                     /experiment="experimental evidence, no additional 
+                     detailsrecorded"
+                     /protein_id="CAC42808.1"
+                     /translation="MSIDVSEKLKLIRESERLNRKEFSELTGVAYSSLSSYESRSKNAG
+                     VEAIMKVLQHPRFTKYTLWFMTDQVAPEAGQIAPALAHFGQNETTSPHSGQKTG"
+     primer_bind     1818..1840
+                     /label=1637
+     primer_bind     1842..1861
+                     /label=1612
+                     /note="sequencing primers for g388"
+     misc_feature    1876..2009
+                     /label=DT56
+     terminator      1938..2009
+                     /label=rrnB T1 terminator
+                     /note="transcription terminator T1 from the E. coli rrnB 
+                     gene"
+     primer_bind     complement(1976..2043)
+                     /label=2129
+     misc_feature    2010..2013
+                     /label=scar J
+     primer_bind     2014..2038
+                     /label=2118
+     misc_feature    2015..2020
+                     /label=bsaI
+     primer_bind     complement(2032..2048)
+                     /label=T2S-scrn-BCsubmod-rev (63)
+     rep_origin      complement(2049..4263)
+                     /direction=LEFT
+                     /label=pSC101 origin var1
+     CDS             2795..3745
+                     /label=_RepA E93V, pSC101 replication protein var1
+                     /note="/vntifkey=33"
+     primer_bind     complement(4236..4293)
+                     /label=853
+     primer_bind     4264..4330
+                     /label=bb-ampR-for (326)
+     primer_bind     4264..4323
+                     /label=856
+     CDS             complement(4358..5218)
+                     /label=beta lactamase
+                     /label=beta\lactamase
+                     /note="/vntifkey=4"
+     promoter        complement(5219..5323)
+                     /gene="bla"
+                     /label=AmpR promoter
+ORIGIN
+        1 cacatttccc cgaaaagtgc cacctgacgt ctaagaaacc attattatca tgacattaac
+       61 ctataaaaat aggcgtatca cgaggccctt tcgtctcgcg cgtttcggtg atgacggtga
+      121 aaacctctga cacatgcagc tcccggagac ggtcacagct tgtctgtaag cggatgccgg
+      181 gagcagacaa gcccgtcagg gcgcgtcagc gggtgttggc gggtgtcggg gctggcttaa
+      241 ctatgcggca tcagagcaga ggtctcggga aaacaaacag acaatctggt ctgtttgtat
+      301 tatggaaaat ttttctgtat aatagattca acaaacagac aatctggtct gtttgtatta
+      361 tagggtgtct caaggtgcgt accttgactg atgagtccga aaggacgaaa cacccctcta
+      421 caaataattt tgtttaatat ttttaataaa tagggttatg aagaagattc gccttcccga
+      481 aatgattgac tacttccgta aggaaaacgg ctggactatg aaagagtttg gtgaaaaatt
+      541 agggaagagt gagagcgcta ttagcaagtg gatcaagggg gtacgctccc ctatggtaga
+      601 ggattttgac aagatggtga atttatttaa cactgaccca gaaaccctga tgtatggtgc
+      661 gtcagattta tctacgacgt tgagcgaaat caataagatt tcgagccaac ttgaggaacc
+      721 gcgccagaag gttgtactga atacggcaaa taatcagctt gacgaacaaa atcaggaaaa
+      781 gaaaaaggaa tctaaagtca tccctattaa caaaatccca gatgacttac caccctacat
+      841 tagtcgcaaa attctggaaa attttgtaat gccgactaac actatggaat acgaagctga
+      901 tgaagatatg gtggacgtac ccatccttgg gcgcatcgcg gcgggccttc cgcttgacgc
+      961 ggtagaaaac tttgatggaa cgcgcccagt ccctgcacat ttcctttcga gtgcccgtga
+     1021 ttactattgg cttatggtgg acggccattc tatggaacct aagattccgt acggagcata
+     1081 cgtcttgatc gaagccgtcc ccgatgtgag cgatgggacc attggtgccg tcttattcca
+     1141 tgatgattgt caggcgacgc tgaaaaaggt atatcacgag atcgactgtt tgcgcttagt
+     1201 ctcaattaac aaagaattta aggaccaatt cgccacgcaa gataatccag ctgcagtgat
+     1261 tggtcaagca gttaaggttg aaatcgactt gtaattcagc caaaaaactt aagaccgccg
+     1321 gtcttgtcca ctaccttgca gtaatgcggt ggacaggatc ggcggttttc ttttctcttc
+     1381 tcaaaggagc cacaagctcg aaaagttcat gaaacgtgaa cttgacagct agctcagtcc
+     1441 taggtataaa gttcatgaaa cgtgaactcc acctgaagtc gtcaagtgct gtgcttgcac
+     1501 ttctgatgag gcagtgatgc cgaaacgacc tctacaaata attttgttta attatcttag
+     1561 gtacagggca cataaatgtc aatagacgtt tcggagaagt tgaagctaat ccgtgaatct
+     1621 gaaaggttaa accgtaaaga attcagtgaa ttaactggtg tagcctacag ctcactttcg
+     1681 agctatgaga gccggtcaaa aaacgctgga gttgaagcca taatgaaggt cttacaacat
+     1741 cctagattta ctaaatatac tttgtggttc atgactgatc aggtagctcc agaagccggg
+     1801 caaattgcgc ccgctctcgc acactttggg caaaacgaaa caacgtcgcc ccactccggt
+     1861 caaaagactg gttaatacca ccgtcaaaaa aaacggcgct ttttagcgcc gtttttattt
+     1921 ttcaaccttc caggcatcaa ataaaacgaa aggctcagtc gaaagactgg gcctttcgtt
+     1981 ttatctgttg tttgtcggtg aacgctctca accagagacc cacctcgctc actgactcgc
+     2041 tgcgctcgag taagacgggt aagcctgttg atgataccgc tgccttactg ggtgcattag
+     2101 ccagtctgaa tgacctgtca cgggataatc cgaagtggtc agactggaaa atcagagggc
+     2161 aggaactgct gaacagcaaa aagtcagata gcaccacata gcagacccgc cataaaacgc
+     2221 cctgagaagc ccgtgacggg cttttcttgt attatgggta gtttccttgc atgaatccat
+     2281 aaaaggcgcc tgtagtgcca tttaccccca ttcactgcca gagccgtgag cgcagcgaac
+     2341 tgaatgtcac gaaaaagaca gcgactcagg tgcctgatgg tcggagacaa aaggaatatt
+     2401 cagcgatttg cccgagcttg cgagggtgct acttaagcct ttagggtttt aaggtctgtt
+     2461 ttgtagagga gcaaacagcg tttgcgacat ccttttgtaa tactgcggaa ctgactaaag
+     2521 tagtgagtta tacacagggc tgggatctat tctttttatc tttttttatt ctttctttat
+     2581 tctataaatt ataaccactt gaatataaac aaaaaaaaca cacaaaggtc tagcggaatt
+     2641 tacagagggt ctagcagaat ttacaagttt tccagcaaag gtctagcaga atttacagat
+     2701 acccacaact caaaggaaaa ggactagtaa ttatcattga ctagcccatc tcaattggta
+     2761 tagtgattaa aatcacctag accaattgag atgtatgtct gaattagttg ttttcaaagc
+     2821 aaatgaacta gcgattagtc gctatgactt aacggagcat gaaaccaagc taattttatg
+     2881 ctgtgtggca ctactcaacc ccacgattga aaaccctaca aggaaagaac ggacggtatc
+     2941 gttcacttat aaccaatacg ctcagatgat gaacatcagt agggaaaatg cttatggtgt
+     3001 attagctaaa gcaaccagag agctgatgac gagaactgtg gaaatcagga atcctttggt
+     3061 taaaggcttt gttattttcc agtggacaaa ctatgccaag ttctcaagcg aaaaattaga
+     3121 attagttttt agtgaagaga tattgcctta tcttttccag ttaaaaaaat tcataaaata
+     3181 taatctggaa catgttaagt cttttgaaaa caaatactct atgaggattt atgagtggtt
+     3241 attaaaagaa ctaacacaaa agaaaactca caaggcaaat atagagatta gccttgatga
+     3301 atttaagttc atgttaatgc ttgaaaataa ctaccatgag tttaaaaggc ttaaccaatg
+     3361 ggttttgaaa ccaataagta aagatttaaa cacttacagc aatatgaaat tggtggttga
+     3421 taagcgaggc cgcccgactg atacgttgat tttccaagtt gaactagata gacaaatgga
+     3481 tctcgtaacc gaacttgaga acaaccagat aaaaatgaat ggtgacaaaa taccaacaac
+     3541 cattacatca gattcctacc tacataacgg actaagaaaa acactacacg atgctttaac
+     3601 tgcaaaaatt cagctcacca gttttgaggc aaaatttttg agtgacatgc aaagtaagta
+     3661 tgatctcaat ggttcgttct catggctcac gcaaaaacaa cgaaccacac tagagaacat
+     3721 actggctaaa tacggaagga tctgaggttc ttatggctct tgtatctatc agtgaagcat
+     3781 caagactaac aaacaaaagt agaacaactg ttcaccgtta catatcaaag ggaaaactgt
+     3841 ccatatgcac agatgaaaac ggtgtaaaaa agatagatac atcagagctt ttacgagttt
+     3901 ttggtgcatt caaagctgtt caccatgaac agatcgacaa tgtaacagat gaacagcatg
+     3961 taacacctaa tagaacaggt gaaaccagta aaacaaagca actagaacat gaaattgaac
+     4021 acctgagaca acttgttaca gctcaacagt cacacataga cagcctgaaa caggcgatgc
+     4081 tgcttatcga atcaaagctg ccgacaacac gggagccagt gacgcctccc gtggggaaaa
+     4141 aatcatggca attctggaag aaatagcgct ttcagccggc aaaccggctg aagccggatc
+     4201 tgcgattctg ataacaaact agcaacacca gaacagcccg tttgcgggca gcaaaacccg
+     4261 tacgattatc aaaaaggatc ttcacctaga tccttttaaa ttaaaaatga agttttaaat
+     4321 caatctaaag tatatatgag taaacttggt ctgacagtta ccaatgctta atcagtgagg
+     4381 cacctatctc agcgatctgt ctatttcgtt catccatagt tgcctgactc cccgtcgtgt
+     4441 agataactac gatacgggag ggcttaccat ctggccccag tgctgcaatg ataccgcgag
+     4501 agccacgctc accggctcca gatttatcag caataaacca gccagccgga agggccgagc
+     4561 gcagaagtgg tcctgcaact ttatccgcct ccatccagtc tattaattgt tgccgggaag
+     4621 ctagagtaag tagttcgcca gttaatagtt tgcgcaacgt tgttgccatt gctacaggca
+     4681 tcgtggtgtc acgctcgtcg tttggtatgg cttcattcag ctccggttcc caacgatcaa
+     4741 ggcgagttac atgatccccc atgttgtgca aaaaagcggt tagctccttc ggtcctccga
+     4801 tcgttgtcag aagtaagttg gccgcagtgt tatcactcat ggttatggca gcactgcata
+     4861 attctcttac tgtcatgcca tccgtaagat gcttttctgt gactggtgag tactcaacca
+     4921 agtcattctg agaatagtgt atgcggcgac cgagttgctc ttgcccggcg tcaatacggg
+     4981 ataataccgc gccacatagc agaactttaa aagtgctcat cattggaaaa cgttcttcgg
+     5041 ggcgaaaact ctcaaggatc ttaccgctgt tgagatccag ttcgatgtaa cccactcgtg
+     5101 cacccaactg atcttcagca tcttttactt tcaccagcgt ttctgggtga gcaaaaacag
+     5161 gaaggcaaaa tgccgcaaaa aagggaataa gggcgacacg gaaatgttga atactcatac
+     5221 tcttcctttt tcaatattat tgaagcattt atcagggtta ttgtctcatg agcggataca
+     5281 tatttgaatg tatttagaaa aataaacaaa taggggttcc gcg
+//

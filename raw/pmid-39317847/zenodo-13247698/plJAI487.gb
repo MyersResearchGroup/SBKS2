@@ -1,0 +1,500 @@
+LOCUS       g487_circuit-g77        6133 bp DNA     circular SYN 13-MAR-2022
+DEFINITION  synthetic circular DNA
+ACCESSION   .
+VERSION     .
+KEYWORDS    .
+SOURCE      synthetic DNA construct
+  ORGANISM  recombinant plasmid
+REFERENCE   1  (bases 1 to 6133)
+  AUTHORS   Jai Padmakumar
+  TITLE     Direct Submission
+  JOURNAL   Exported Aug 7, 2024 from SnapGene 7.2.1
+            https://www.snapgene.com
+FEATURES             Location/Qualifiers
+     source          1..6133
+                     /mol_type="other DNA"
+                     /organism="recombinant plasmid"
+     misc_feature    1..46
+                     /locus_tag="MCS"
+                     /label=MCS
+     misc_feature    69..72
+                     /label=A-scar (JAI)
+                     /label=A-scar
+     misc_feature    73..143
+                     /label=in1
+     misc_feature    73..87
+                     /label=Interstitial Spacer
+     misc_feature    88..143
+                     /label=pTac Minimal Promoter
+     promoter        join(90..95,96..111,112..118)
+                     /label=tac promoter
+                     /note="strong E. coli promoter; hybrid between the trp and 
+                     lac UV5 promoters"
+     protein_bind    124..143
+                     /label=lac operator (symmetric)
+                     /bound_moiety="lac repressor encoded by lacI"
+                     /note="The lac repressor binds to the lac operator to 
+                     inhibit transcription in E. coli. This inhibition can be 
+                     relieved by adding lactose or 
+                     isopropyl-beta-D-thiogalactopyranoside (IPTG). The 
+                     symmetric lac operator was optimized for tight binding of 
+                     lac repressor."
+     misc_feature    144..147
+                     /label=scar M
+     misc_feature    148..222
+                     /label=ribozyme (RiboJ69)
+     primer_bind     151..207
+                     /label=OE_3-TP901 (143)
+     primer_bind     complement(192..222)
+                     
+     primer_bind     complement(192..222)
+                     /label=gib-pl15-ci_rbslib-A-rev (66**)
+     misc_feature    223..244
+                     /label=R2
+     CDS             245..787
+                     /codon_start=1
+                     /label=TP901 cI
+                     /translation="MKTDTSNRLKQIMAERNLKQVDILNLSIPFQKKFGIKLSKSTLSQ
+                     YVNSVQSPDQNRIYLLAKTLGVSEAWLMGFDVPMVESSKIENDSENIEETITVMKKLEE
+                     PRQKVVLDTAKIQLKEQDEQNKVKQIEDYRLSDEYLEEQISKASAYGGGQLNDNDKEFF
+                     KRLLKNTLKEKIDKGDL"
+     terminator      788..870
+                     /label=terminator (rpoC)
+     misc_feature    871..874
+                     /label=scar N
+     misc_feature    875..945
+                     /label=in1
+     misc_feature    875..889
+                     /label=Interstitial Spacer
+     misc_feature    890..945
+                     /label=pTac Minimal Promoter
+     promoter        join(892..897,898..913,914..920)
+                     /label=tac promoter
+                     /note="strong E. coli promoter; hybrid between the trp and 
+                     lac UV5 promoters"
+     protein_bind    926..945
+                     /label=lac operator (symmetric)
+                     /bound_moiety="lac repressor encoded by lacI"
+                     /note="The lac repressor binds to the lac operator to 
+                     inhibit transcription in E. coli. This inhibition can be 
+                     relieved by adding lactose or 
+                     isopropyl-beta-D-thiogalactopyranoside (IPTG). The 
+                     symmetric lac operator was optimized for tight binding of 
+                     lac repressor."
+     misc_feature    946..949
+                     /label=scar G
+     misc_feature    join(950..956,957..1024)
+                     /label=RiboJ64
+     misc_feature    1025..1047
+                     /label=R3 (R14)
+                     /note="C11 from RBSlibB"
+     variation       1048..1347
+                     /label=vir22 deletion/insertion
+                     /note="vir22 deletion/insertion"
+     variation       1048..1347
+                     /label=vir94 deletion/insertion
+                     /note="vir94 deletion/insertion"
+     gene            1048..1347
+                     /gene="C"
+                     /locus_tag="P2p32"
+                     /label=C
+                     /db_xref="GeneID:1261527"
+     CDS             1048..1347
+                     /codon_start=1
+                     /gene="C"
+                     /locus_tag="P2p32"
+                     /product="gpC"
+                     /function="immunity repressor"
+                     /label=P2
+                     /db_xref="GeneID:1261527"
+                     /protein_id="NP_046787.1"
+                     /translation="MSNTISEKIVLMRKSEYLSRQQLADLTGVPYGTLSYYESGRSTPP
+                     TDVMMNILQTPQFTKYTLWFMTNQIAPESGQIAPALAHFGQNETTSPHSGQKTG"
+     variation       1099..1347
+                     /label=vir 79 deletion
+                     /note="vir 79 deletion"
+     primer_bind     1114..1135
+                     /label=2002
+     primer_bind     complement(1114..1135)
+                     /label=2003
+     misc_feature    1348..1450
+                     /label=DT86
+     misc_feature    1451..1454
+                     /label=scar H
+     misc_feature    1455..1535
+                     /label=in76
+     promoter        1455..1535
+                     /label=pPhlF
+     misc_feature    1536..1539
+                     /label=scar A
+     misc_feature    join(1540..1546,1547..1614)
+                     /label=RiboJ54
+     primer_bind     complement(1584..1614)
+                     
+     primer_bind     complement(1584..1614)
+                     /label=gib-pl15-ci_rbslib-A-rev (66**)
+     misc_feature    1615..1636
+                     /label=R3 (R1)
+     primer_bind     1633..1652
+                     /label=gib-pl15-ci_rbslib-A-for (64)
+     primer_bind     1633..1652
+                     /label=gib-pl15-ci_rbslib-B-for (65)
+     CDS             1637..2350
+                     /codon_start=1
+                     /label=cI
+                     /translation="MSTKKKPLTQEQLEDARRLKAIYEKKKNELGLSQESVADKMGMGQ
+                     SGVGALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYEMYEAVSMQPSLRSEYEY
+                     PVFSHVQAGMFSPELRTFTKGDAERWVSTTKKASDSAFWLEVEGNSMTAPTGSKPSFPD
+                     GMLILVDPEQAVEPGDFCIARLGGDEFTFKKLIRDSGQVFLQPLNPQYPMIPCNESCSV
+                     VGKVIASQWPEETFG"
+     primer_bind     1682..1706
+                     /label=2000
+     primer_bind     complement(1682..1706)
+                     /label=2001
+     primer_bind     complement(2322..2351)
+                     /label=cI-rev (#4)
+                     /note="reverse primer for cI. primer adds WT TGA stop 
+                     codon. + 30 bp homology to terminator ECK120033737"
+     misc_feature    2351..2516
+                     /label=Ret0
+     misc_feature    2517..2520
+                     /label=scar B
+     promoter        2521..2600
+                     /label=pTP901
+     misc_feature    2521..2535
+                     /label=spacer
+     misc_feature    2601..2604
+                     /label=scar K
+     misc_feature    join(2605..2612,2613..2682)
+                     /label=SarJ
+     misc_feature    2683..2706
+                     /label=R1 (R17)
+     CDS             2707..3000
+                     /codon_start=1
+                     /gene="C"
+                     /locus_tag="WPhip32"
+                     /product="C"
+                     /label=Wphi
+                     /note="immunity repressor"
+                     /db_xref="GeneID:1457762"
+                     /experiment="experimental evidence, no additional 
+                     detailsrecorded"
+                     /protein_id="NP_878229.1"
+                     /translation="MQTFEKLKAIRKAEGLTQAKFSEISGIALGTVKNYESGHKDPGLS
+                     IVMRVTNTPLFKKYTLWLMTGDTSPQAGQIAPALAHIGQKPTESDHSEKQTG"
+     gene            2707..3000
+                     /gene="C"
+                     /locus_tag="WPhip32"
+                     /label=C
+                     /db_xref="GeneID:1457762"
+     primer_bind     2743..2761
+                     /label=1878
+     primer_bind     complement(2743..2761)
+                     /label=1879
+     misc_feature    3001..3147
+                     /label=DT19
+     misc_feature    3148..3151
+                     /label=scar L
+     promoter        3152..3240
+                     /label=pP2
+     misc_feature    3152..3166
+                     /label=spacer
+     variation       3167..3174
+                     /label=vir22 deletion/insertion
+                     /note="vir22 deletion/insertion"
+     variation       3167..3174
+                     /label=vir94 deletion/insertion
+                     /note="vir94 deletion/insertion"
+     variation       3172..3174
+                     /label=vir24 deletion
+                     /note="vir24 deletion"
+     variation       3173..3174
+                     /label=vir3 deletion
+                     /note="vir3 deletion"
+     variation       3175..3178
+                     /label=vir22 deletion/insertion
+                     /note="vir22 deletion/insertion"
+     variation       3175..3178
+                     /label=vir94 deletion/insertion
+                     /note="vir94 deletion/insertion"
+     variation       3175..3178
+                     /label=vir24 deletion
+                     /note="vir24 deletion"
+     variation       3175..3178
+                     /label=vir3 deletion
+                     /note="vir3 deletion"
+     variation       3177..3178
+                     /label=vir65 deletion
+                     /note="vir65 deletion"
+     variation       3179..3221
+                     /label=vir22 deletion/insertion
+                     /note="vir22 deletion/insertion"
+     variation       3179..3221
+                     /label=vir94 deletion/insertion
+                     /note="vir94 deletion/insertion"
+     gene            complement(3179..3185)
+                     /gene="C"
+                     /locus_tag="P2p32"
+                     /label=C
+                     /db_xref="GeneID:1261527"
+     variation       3194..3221
+                     /label=vir24 deletion
+                     /note="vir24 deletion"
+     variation       3195..3211
+                     /label=vir3 deletion
+                     /note="vir3 deletion"
+     variation       3199..3215
+                     /label=vir65 deletion
+                     /note="vir65 deletion"
+     variation       3208..3221
+                     /label=vir40 deletion
+                     /note="vir40 deletion"
+     variation       3229..3232
+                     /label=vir22 deletion/insertion
+                     /note="vir22 deletion/insertion"
+     variation       3229..3232
+                     /label=vir94 deletion/insertion
+                     /note="vir94 deletion/insertion"
+     variation       3229..3232
+                     /label=vir24 deletion
+                     /note="vir24 deletion"
+     variation       3229..3232
+                     /label=vir3 deletion
+                     /note="vir3 deletion"
+     variation       3229..3232
+                     /label=vir65 deletion
+                     /note="vir65 deletion"
+     variation       3230..3232
+                     /label=vir40 deletion
+                     /note="vir40 deletion"
+     variation       3233..3240
+                     /label=vir22 deletion/insertion
+                     /note="vir22 deletion/insertion"
+     variation       3233..3240
+                     /label=vir94 deletion/insertion
+                     /note="vir94 deletion/insertion"
+     variation       3233..3240
+                     /label=vir24 deletion
+                     /note="vir24 deletion"
+     variation       3233..3240
+                     /label=vir40 deletion
+                     /note="vir40 deletion"
+     variation       3233..3237
+                     /label=vir65 deletion
+                     /note="vir65 deletion"
+     variation       3233
+                     /label=vir3 deletion
+                     /note="vir3 deletion"
+     misc_feature    3241..3244
+                     /label=scar C
+     misc_feature    join(3245..3255,3256..3325)
+                     /label=PlmJ
+     misc_feature    3326..3348
+                     /label=R2 (R9)
+     CDS             3349..4056
+                     /codon_start=1
+                     /gene="cI"
+                     /gene_synonym="L0085"
+                     /locus_tag="933Wp25"
+                     /product="repressor protein CI"
+                     /function="maintain lysogenic state"
+                     /label=933W cI
+                     /note="similar to CI protein of bacteriophage H19B 
+                     andHK022"
+                     /db_xref="GeneID:1261955"
+                     /protein_id="NP_049485.1"
+                     /translation="MVQNEKVRKEFAQRLAQACKEAGLDEHGRGMAIARALSLSSKGVS
+                     KWFNAESLPRQEKMNALAKFLNVDVVWLQHGTSLNGANDEDTLSFVGKLKKGLVRVVGE
+                     AILGVDGAIEMTEERDGWLKIYSDDPDAFGLRVKGDSMWPRIKSGEYVLIEPNTKVFPG
+                     DEVFVRTVEGHNMIKVLGYDRDGEYQFTSINQDHRPITLPYHQVAKVEYVAGILKQSRH
+                     LDDIEAREWLKSS"
+     gene            3349..4056
+                     /gene="cI"
+                     /gene_synonym="L0085"
+                     /locus_tag="933Wp25"
+                     /label=cI
+                     /db_xref="GeneID:1261955"
+     primer_bind     3966..3989
+                     /label=1877
+     primer_bind     complement(3966..3989)
+                     /label=1999
+     misc_feature    4057..4142
+                     /label=DT36
+     primer_bind     4143..4176
+                     /label=861
+     primer_bind     4143..4173
+                     /label=1168
+     misc_feature    4143..4146
+                     /label=C-scar (JAI)
+     misc_feature    join(4147..4173,4174..4209)
+                     /locus_tag="attP2"
+                     /label=attP2
+     primer_bind     complement(4182..4209)
+                     /label=R6K-seq-v2-rev (875)
+     primer_bind     complement(4182..4209)
+                     /label=875
+     misc_feature    4210..4237
+                     /locus_tag="pOR10 ori Seq - F"
+                     /label=pOR10 ori Seq - F
+     primer_bind     complement(4212..4246)
+                     /label=R6K-seq-v3-rev (877)
+     primer_bind     complement(4248..4270)
+                     /label=R6K-seq-rev (318)
+     misc_feature    4301..4750
+                     /locus_tag="R6K ori"
+                     /label=R6K ori
+     rep_origin      4331..4719
+                     /label=R6K gamma ori
+                     /note="gamma replication origin from E. coli plasmid R6K; 
+                     requires the R6K initiator protein pi for replication"
+     rep_origin      4756..5015
+                     /locus_tag="oriT"
+                     /label=oriT
+                     /note="oriT"
+     terminator      5022..5116
+                     /label=lambda t0 terminator
+                     /note="transcription terminator from phage lambda"
+     misc_feature    5051..5074
+                     /locus_tag="pOR10 ori Seq - R"
+                     /label=pOR10 ori Seq - R
+     CDS             complement(5127..5942)
+                     /codon_start=1
+                     /gene="aph(3')-Ia"
+                     /product="aminoglycoside phosphotransferase"
+                     /label=KanR
+                     /note="confers resistance to kanamycin in bacteria or G418 
+                     (Geneticin(R)) in eukaryotes"
+                     /translation="MSHIQRETSCSRPRLNSNMDADLYGYKWARDNVGQSGATIYRLYG
+                     KPDAPELFLKHGKGSVANDVTDEMVRLNWLTEFMPLPTIKHFIRTPDDAWLLTTAIPGK
+                     TAFQVLEEYPDSGENIVDALAVFLRRLHSIPVCNCPFNSDRVFRLAQAQSRMNNGLVDA
+                     SDFDDERNGWPVEQVWKEMHKLLPFSPDSVVTHGDFSLDNLIFDEGKLIGCIDVGRVGI
+                     ADRYQDLAILWNCLGEFSPSLQKRLFQKYGIDNPDMNKLQFHLMLDEFF"
+     promoter        complement(5943..6034)
+                     /gene="bla"
+                     /label=AmpR promoter
+     misc_feature    5946..5955
+                     /locus_tag="RBS (KanR)"
+                     /label=RBS (KanR)
+     misc_feature    5984..5990
+                     /locus_tag="-10 KanR"
+                     /label=-10 KanR
+     misc_feature    6007..6012
+                     /locus_tag="-35 KanR"
+                     /label=-35 KanR
+     primer_bind     6035..6077
+                     /label=R6K-seq-v3-for (876)
+     protein_bind    6086..6133
+                     /label=FRT
+                     /bound_moiety="FLP recombinase from the Saccharomyces 
+                     cerevisiae 2u plasmid"
+                     /note="FLP-mediated recombination occurs in the 8-bp core 
+                     sequence TCTAGAAA (Turan and Bode, 2011)."
+     primer_bind     6093..6122
+                     /label=R6K-seq-for (317)
+     primer_bind     join(6127..6133,1..20)
+                     /label=R6K-seq-v2-for (874)
+ORIGIN
+        1 ggatccgaat tcgagctccg tcgacactag tgcggccgca ctcgagggca tcagagcaga
+       61 ttgtactggt acaacgatcg ttggctgtgt tgacaattaa tcatcggctc gtataatgtg
+      121 tggaattgtg agcgctcaca atttcaaagc tgtcaaggcg tgtgcttcgc cttctgatga
+      181 gcccgtgagg gcgaaacagc ctctacaaat aattttgttt aagctggtac tgctcgagta
+      241 tcttatgaag actgacacat caaatcgctt aaagcagatc atggctgagc gcaaccttaa
+      301 acaagtggat atcctgaatc ttagcatccc ttttcaaaaa aaattcggga tcaaattgag
+      361 caagtccacc ctttcgcaat acgtcaactc ggtacaatcc ccagaccaga accgtattta
+      421 cctgttagcc aagaccttgg gggtaagtga agcatggttg atgggattcg acgttccaat
+      481 ggtggaatcc tcgaagattg agaatgattc agagaacatt gaggagacga tcaccgtcat
+      541 gaagaagctg gaagagccgc gtcagaaagt ggtcttggat acagcaaaaa ttcagttaaa
+      601 ggagcaggat gaacagaata aggtaaagca gatcgaggac tatcgcttat ccgacgaata
+      661 tttggaggag cagatcagca aggcgtcggc ttacggaggg gggcaactta acgataatga
+      721 taaggaattt ttcaaacgtc tgctgaaaaa cacccttaag gagaaaattg acaaaggcga
+      781 tctttgagta atcgttaatc cgcaaataac gtaaaaaccc gcttcggcgg gtttttttat
+      841 ggggggagtt tagggaaaga gcatttgtca ggaaaacgat cgttggctgt gttgacaatt
+      901 aatcatcggc tcgtataatg tgtggaattg tgagcgctca caattattaa ggagtcaatt
+      961 aatgtgcttt taattctgat gagacggtga cgtcgaaact ccctctacaa ataattttgt
+     1021 ttaatttttc tccactacga tggtaatatg tcaaacacga taagcgagaa gatagtctta
+     1081 atgcgaaaat cagagtattt gagcagacaa caacttgctg atttaacagg ggttccgtat
+     1141 ggcacgctga gttactatga aagtggtcgt tcaacacctc caacagatgt catgatgaac
+     1201 atcctgcaga ccccacaatt caccaaatac actttatggt tcatgaccaa tcagatcgct
+     1261 cctgagtccg ggcaaattgc gcccgctctc gcacactttg ggcaaaacga aacaacgtcg
+     1321 ccccactccg gtcaaaagac tggttaataa tcattcttag cgtgaccggg aagtcggtca
+     1381 cgctacctct tctgaagaaa cagcaaacaa tccaaaacgc cgcgttcagc ggcgtttttt
+     1441 ctgcttttct aaaaaacgat cgttggctgc gacgtacggt ggaatctgat tcgttaccaa
+     1501 ttgacatgat acgaaacgta ccgtatcgtt aaggtcatca ggggtcagtt gatgtgcttt
+     1561 caactctgat gagtcagtga tgacgaaacc ccctctacaa ataattttgt ttaaaacatc
+     1621 acacgttagc ctctacatga gcacaaaaaa gaaaccatta acacaagagc agcttgagga
+     1681 cgcacgtcgc cttaaagcaa tttatgaaaa aaagaaaaat gaacttggct tatcccagga
+     1741 atctgtcgca gacaagatgg ggatggggca gtcaggcgtt ggtgctttat ttaatggcat
+     1801 caatgcatta aatgcttata acgccgcatt gcttgcaaaa attctcaaag ttagcgttga
+     1861 agaatttagc ccttcaatcg ccagagaaat ctacgagatg tatgaagcgg ttagtatgca
+     1921 gccgtcactt agaagtgagt atgagtaccc tgttttttct catgttcagg cagggatgtt
+     1981 ctcacctgag cttagaacct ttaccaaagg tgatgcggag agatgggtaa gcacaaccaa
+     2041 aaaagccagt gattctgcat tctggcttga ggttgaaggt aattccatga ccgcaccaac
+     2101 aggctccaag ccaagctttc ctgacggaat gttaattctc gttgaccctg agcaggctgt
+     2161 tgagccaggt gatttctgca tagccagact tgggggtgat gagtttacct tcaagaaact
+     2221 gatcagggat agcggtcagg tgtttttaca accactaaac ccacagtacc caatgatccc
+     2281 atgcaatgag agttgttccg ttgtggggaa agttatcgct agtcagtggc ctgaagagac
+     2341 gtttggctga gcagacaaaa aaaatggcgc acaatgtgcg ccatttttca cttcacaggt
+     2401 actattgttt tgaattgaaa agggcgcttc ggcgcccttt ttgcatttgt tgacggcata
+     2461 tatttgtata tcgaagcgcc ctgatgggcg ctttttttat ttaatcgata accagaatac
+     2521 gccacaagct cgaaaagttc atgaaacgtg aacttgacag ctagctcagt cctaggtata
+     2581 aagttcatga aacgtgaact accggactgt cgccggatgt gtatccgacc tgacgatggc
+     2641 ccaaaagggc cgaaacagtc ctctacaaat aattttgttt aatgccactt acattagcgt
+     2701 ttttgaatgc agacattcga aaaactgaaa gcgattagga aagcagaagg cttaacacag
+     2761 gcgaaattca gcgaaattag cgggatagct ctaggaacag tcaaaaatta cgaaagtggg
+     2821 cataaagacc ctggtctgag catcgttatg cgagtcacaa atacgccttt atttaaaaaa
+     2881 tatacgctct ggttaatgac tggtgatacg tcaccacaag ctggtcagat cgcgccggct
+     2941 ctcgcacaca ttgggcaaaa accaacagaa tcagaccact ccgaaaaaca gactggttaa
+     3001 ttcagccaaa aaacttaaga ccgccggtct tgtccactac cttgcagtaa tgcggtggac
+     3061 aggatcggcg gttttctttt ctcttctcaa ctcggtacca aagacgaaca ataagacgct
+     3121 gaaaagcgtc ttttttcgtt ttggtccgtc aatgattggc gactcggttt agatctcatt
+     3181 gacatggtgt ttagatctca agtactgtta gtttagatgt acaattttgt tagtttagat
+     3241 tacaagtcat aagtctgggc taagcccact gatgagtcgc tgaaatgcga cgaaacttat
+     3301 gacctctaca aataattttg tttaagcact acggcattaa gcgctcaaat ggttcagaat
+     3361 gaaaaagtgc gcaaagaatt cgcccagcgg ctagcgcaag cctgtaaaga agctggtctt
+     3421 gatgaacatg gtaggggaat ggctatagcc cgtgcccttt ctctttcgtc caaaggcgtt
+     3481 agcaaatggt ttaatgctga gtctttaccg cgtcaggaaa aaatgaatgc gcttgcgaaa
+     3541 tttctaaacg ttgatgttgt ttggcttcag cacggcactt cgttaaatgg agcgaatgat
+     3601 gaagatactc tttcatttgt tggcaaatta aaaaaagggt tagtgcgcgt ggttggtgag
+     3661 gcaattcttg gtgttgatgg tgccatcgag atgaccgaag aacgcgatgg gtggctcaaa
+     3721 atttatagcg atgatccaga tgcctttggt ctgcgtgtga aaggagacag catgtggccc
+     3781 agaataaaat caggagaata tgtactcatt gagcctaaca ccaaagtatt cccgggtgat
+     3841 gaggtgtttg tcagaaccgt tgaaggacac aacatgatta aggttcttgg ctatgacaga
+     3901 gatggagaat accaatttac aagcattaac caggatcaca ggcctataac gttgccttat
+     3961 catcaagtag caaaggtgga gtatgtagct ggtattctga agcaatctcg ccatctggat
+     4021 gacatcgagg caagggagtg gctgaaaagt tcgtgagatc taactaaaaa ggccgctctg
+     4081 cggccttttt tcttttcact gtaacaacgg aaaccggcca ttgcgccggt tttttttggc
+     4141 cttcgagctc atgtatgtgt ctacgcgaga ttctcgcccg agaacttctg caaggcactg
+     4201 ctcttggcta ggcggtaata cggttatcca cagaatcagg ggataacgca ggaaagaaca
+     4261 tgtgagcaaa aggccagcaa aaggccagga accgtaaaaa tgattcgcac gggcccatgg
+     4321 ctaattccca tgtcagccgt taagtgttcc tgtgtcactc aaaattgctt tgagaggctc
+     4381 taagggcttc tcagtgcgtt acatccctgg cttgttgtcc acaaccgtta aaccttaaaa
+     4441 gctttaaaag ccttatatat tctttttttt cttataaaac ttaaaacctt agaggctatt
+     4501 taagttgctg atttatatta attttattgt tcaaacatga gagcttagta cgtgaaacat
+     4561 gagagcttag tacgttagcc atgagagctt agtacgttag ccatgagggt ttagttcgtt
+     4621 aaacatgaga gcttagtacg ttaaacatga gagcttagta cgtgaaacat gagagcttag
+     4681 tacgtactat caacaggttg aactgctgat cttcagatcc tctacgccgg acgcatcgtg
+     4741 gccggatctt cttgtagctt atcggccagc ctcgcagagc aggattcccg ttgagcaccg
+     4801 ccaggtgcga ataagggaca gtgaagaagg aacacccgct cgcgggtggg cctacttcac
+     4861 ctatcctgcc cggctgacgc cgttggatac accaaggaaa gtctacacga accctttggc
+     4921 aaaatcctgt atatcgtgcg aaaaaggatg gatataccga aaaaatcgct ataatgaccc
+     4981 cgaagcaggg ttatgcagcg gaaagtatac cttaagcttg gattctcacc aataaaaaac
+     5041 gcccggcggc aaccgagcgt tctgaacaaa tccagatgga gttctgaggt cattactgga
+     5101 tctatcaaca ggagtccaag cgagctttag aaaaactcat cgagcatcaa atgaaactgc
+     5161 aatttattca tatcaggatt atcaatacca tatttttgaa aaagccgttt ctgtaatgaa
+     5221 ggagaaaact caccgaggca gttccatagg atggcaagat cctggtatcg gtctgcgatt
+     5281 ccgactcgtc caacatcaat acaacctatt aatttcccct cgtcaaaaat aaggttatca
+     5341 agtgagaaat caccatgagt gacgactgaa tccggtgaga atggcaaaag tttatgcatt
+     5401 tctttccaga cttgttcaac aggccagcca ttacgctcgt catcaaaatc actcgcatca
+     5461 accaaaccgt tattcattcg tgattgcgcc tgagcgagac gaaatacgcg gtcgctgtta
+     5521 aaaggacaat tacaaacagg aatcgaatgc aaccggcgca ggaacactgc cagcgcatca
+     5581 acaatatttt cacctgaatc aggatattct tctaatacct ggaatgctgt tttcccgggg
+     5641 atcgcagtgg tgagtaacca tgcatcatca ggagtacgga taaaatgctt gatggtcgga
+     5701 agaggcataa attccgtcag ccagtttagt ctgaccatct catctgtaac atcattggca
+     5761 acgctacctt tgccatgttt cagaaacaac tctggcgcat cgggcttccc atacaatcga
+     5821 tagattgtcg cacctgattg cccgacatta tcgcgagccc atttataccc atataaatca
+     5881 gcatccatgt tggaatttaa tcgcggccta gagcaagacg tttcccgttg aatatggctc
+     5941 atactcttcc tttttcaata ttattgaagc atttatcagg gttattgtct catgagcgga
+     6001 tacatatttg aatgtattta gaaaaataaa caaataggca tggtctaaga aaccattatt
+     6061 atcatgacat taacctataa aaatagaagt tcctattccg aagttcctat tctctagaaa
+     6121 gtataggaac ttc
+//
