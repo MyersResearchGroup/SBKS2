@@ -39,6 +39,18 @@
     ],
     "optional_full_dump": "inventory/features.json (gitignored; generate with --full)"
   },
+  "text": {
+    "directory": "text",
+    "generated_by": "scripts/extract_pdf_text.py",
+    "files": [
+      "text/paper.md",
+      "text/supplemental.md",
+      "text/figure_captions.md",
+      "text/table_captions.md",
+      "text/summary.json"
+    ],
+    "note": "Derived text/captions only; figure pixels are not OCR'd."
+  },
   "files": {
     "paper.pdf": {
       "description": "Main article PDF",
@@ -56,6 +68,7 @@
   "notes": [
     "Immutable raw sources for the SBKS2 pilot paper. Do not edit these files in place.",
     "Zenodo GenBank files downloaded and MD5-verified against the Zenodo API checksums; see zenodo-13247698/MANIFEST.json.",
-    "GenBank feature inventory is derived (deterministic parse); regenerate with scripts/parse_genbank_inventory.py."
+    "GenBank feature inventory is derived (deterministic parse); regenerate with scripts/parse_genbank_inventory.py.",
+    "PDF text extracts are derived; regenerate with scripts/extract_pdf_text.py. Figure pixel OCR is deferred."
   ]
 }

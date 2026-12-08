@@ -1,1 +1,2 @@
 biopython>=1.83
+pdfplumber>=0.11.0
