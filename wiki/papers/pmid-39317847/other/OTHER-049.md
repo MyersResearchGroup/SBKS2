@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AGTGGTCGTGATCTGAAACTCGATCACCTGATGAGCTCAAGGCAGAGCGAAACCACCTCTACAAATAATTTTGTTTAA"
-length_bp: 78
+length_bp: "78"
 sequence_sha256: "94bf2ac70f9c4fd72405407ca8a932c2f04b73296be1b86df8a69a88bb8e7a0a"
 aliases: []
 genbank_files:
@@ -19,11 +19,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 4
+  - "paper-context-linked"
+occurrence_count: "4"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # ribozyme (AraJ)
 

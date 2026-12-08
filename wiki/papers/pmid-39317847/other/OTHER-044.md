@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AGCGCTCAACGGGTGTGCTTCCCGTTCTGATGAGTCCGTGAGGACGAAAGCGCCTCTACAAATAATTTTGTTTAA"
-length_bp: 75
+length_bp: "75"
 sequence_sha256: "52ad5f19e3ce2e9d3825c0951879010e55838f6d96ede54311a6a814846cc78e"
 aliases: []
 genbank_files:
@@ -22,11 +22,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 7
+  - "paper-context-linked"
+occurrence_count: "7"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # RiboJ10
 

@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "CTGAAAGTTTTTGCAAGT"
-length_bp: 18
+length_bp: "18"
 sequence_sha256: "147b62ac683c01c901747a44b3f4277803a1bd0dbeb2fc645417d66d589f5615"
 aliases: []
 genbank_files:
@@ -41,10 +41,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 26
+  - "paper-context-linked"
+occurrence_count: "26"
 genbank_feature_types:
   - "regulatory"
 ---
+
 
 # pM; putative maintenance promoter for cI
 

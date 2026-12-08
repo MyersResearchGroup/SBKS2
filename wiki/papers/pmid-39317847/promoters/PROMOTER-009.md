@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTGACATAAGCCTGTTCGGTTCGTAAACT"
-length_bp: 29
+length_bp: "29"
 sequence_sha256: "277f38bdc24a93b62ed2fea4aea4a669a167815fd74f24972b77aabb6dfe9fb1"
 aliases: []
 genbank_files:
@@ -16,10 +16,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 1
+  - "paper-context-linked"
+occurrence_count: "1"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # Pc promoter
 

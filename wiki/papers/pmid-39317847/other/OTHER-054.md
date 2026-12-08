@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "TTAAACAAAATTATTTGTAGAGGATACCGTTTCGGACTTTTGTACTCTTCAGGTGAGACACACATCCCACTACAGCATCT"
-length_bp: 80
+length_bp: "80"
 sequence_sha256: "5a581ee089766cc25e6b3bc51fe5322d9460c9467248d2bfbc661361a35a502e"
 aliases: []
 genbank_files:
@@ -21,11 +21,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 6
+  - "paper-context-linked"
+occurrence_count: "6"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # SccJ
 

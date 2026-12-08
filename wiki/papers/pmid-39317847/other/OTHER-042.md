@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "GTGAAAGAACGGAATCTGGAGGATGTACAC"
-length_bp: 30
+length_bp: "30"
 sequence_sha256: "30b5cf3cd9b6fc86bd00a4b546bd3b77370fba19b9bd319535c7624fe027121f"
 aliases: []
 genbank_files:
@@ -21,11 +21,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 5
+  - "paper-context-linked"
+occurrence_count: "5"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # RBS
 

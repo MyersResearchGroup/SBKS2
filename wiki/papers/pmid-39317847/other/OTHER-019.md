@@ -1,14 +1,14 @@
 ---
 name: "in1"
 id: "pmid-39317847/OTHER-019"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature. Also annotated as: m0, d0."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AACGATCGTTGGCTGTGTTGACAATTAATCATCGGCTCGTATAATGTGTGGAATTGTGAGCGCTCACAATT"
-length_bp: 71
+length_bp: "71"
 sequence_sha256: "b10faf15227cf5a68f9ed1e6b390a24ad4345a8951d65b2cbcf6f5cf8c9d387d"
 aliases:
   - "m0"
@@ -26,11 +26,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 11
+  - "paper-context-linked"
+occurrence_count: "11"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # in1
 

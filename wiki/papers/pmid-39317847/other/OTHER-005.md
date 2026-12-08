@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "ATGTCAATAGACGTTTCGGAGAAGTTGAA"
-length_bp: 29
+length_bp: "29"
 sequence_sha256: "e60566fe858a2346c4fc3808413a0988c5b03d5946495ae01ce577b131a61352"
 aliases: []
 genbank_files:
@@ -23,11 +23,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 7
+  - "paper-context-linked"
+occurrence_count: "7"
 genbank_feature_types:
   - "gene"
 role: "gene"
 ---
+
 
 # C
 

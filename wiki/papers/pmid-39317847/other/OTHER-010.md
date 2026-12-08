@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AACAAACAGACAATCTGGTCTGTTTGTA"
-length_bp: 28
+length_bp: "28"
 sequence_sha256: "a6f292503b59104717bdab0f87350ae29e0bef72ac920086877d24dced6ce24d"
 aliases: []
 genbank_files:
@@ -24,11 +24,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 16
+  - "paper-context-linked"
+occurrence_count: "16"
 genbank_feature_types:
   - "protein_bind"
 role: "protein_bind"
 ---
+
 
 # CuO
 

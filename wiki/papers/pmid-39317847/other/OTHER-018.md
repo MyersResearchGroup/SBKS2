@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AACTACTACGCAAAATTCAACTTCTCCGAAACGTCTATTGACATAATTACTCCGATTGCGTAATTTCTTGCGTAAGCGCTCAACGGGTGTGCTTCCCGTTCTGATGAGTCCGTGAGGACGAAAGCGCCTCTACAAATAATTTTGTTTAA"
-length_bp: 149
+length_bp: "149"
 sequence_sha256: "5f4a97174b5184f05ed1af45ab712e2f4b453a6984384274fed1379bebc10cb7"
 aliases: []
 genbank_files:
@@ -16,11 +16,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 1
+  - "paper-context-linked"
+occurrence_count: "1"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # gblock 36
 

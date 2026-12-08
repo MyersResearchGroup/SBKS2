@@ -1,14 +1,14 @@
 ---
 name: "in114"
 id: "pmid-39317847/PROMOTER-006"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter."
+description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: in76, pPhlF, in126, in2, in27, in1."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "AACGATCGTTGGCTGCGACGTACGGTGGAATCTGATTCGTTACCAATTGACATGATACGAAACGTACCGTATCGTTAAGGT"
-length_bp: 81
+length_bp: "81"
 sequence_sha256: "aad5fe47d18c09f8630ffa5f5a3ea1f04297da95ba113c67b4eae57919895701"
 aliases:
   - "in76"
@@ -36,11 +36,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 23
+  - "paper-context-linked"
+occurrence_count: "23"
 genbank_feature_types:
   - "misc_feature"
   - "promoter"
 ---
+
 
 # in114
 

@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTCTTTCAGGCCGGGTAACACCGTGCGTGTTGACTATTTTACCTCTGGCGGTGATAAT"
-length_bp: 58
+length_bp: "58"
 sequence_sha256: "0b0e4b02a10f5cfeee8dc19d9d7a8b033ee00516e0f0137e5263008242766113"
 aliases: []
 genbank_files:
@@ -28,10 +28,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 13
+  - "paper-context-linked"
+occurrence_count: "13"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # pLambda
 

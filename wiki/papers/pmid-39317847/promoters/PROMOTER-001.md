@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTGCAAAAACTTTCAGTTCAACCATAATAC"
-length_bp: 30
+length_bp: "30"
 sequence_sha256: "ee4d80e26a216975ad0304748f503224e5e905810b31dfe2d04d3ab3fcdbf7dd"
 aliases: []
 genbank_files:
@@ -34,10 +34,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 19
+  - "paper-context-linked"
+occurrence_count: "19"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # 933W Pr
 

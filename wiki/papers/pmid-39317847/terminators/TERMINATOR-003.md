@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "CTTATTCCATAACAAAGCCGGGTAATTCCCGGCTTTGTTGTATCTGAACAATAAATGGATGCCCTGCGTAAGCGGGGCATTTTTCTTCCT"
-length_bp: 90
+length_bp: "90"
 sequence_sha256: "299f24bd67b24f0847d958a0aca6fba1bb269201b3b9a4fe4e4ba7f5d5f1e1c8"
 aliases: []
 genbank_files:
@@ -22,10 +22,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 7
+  - "paper-context-linked"
+occurrence_count: "7"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # DT82
 

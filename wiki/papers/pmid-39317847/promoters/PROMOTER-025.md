@@ -1,14 +1,14 @@
 ---
 name: "R0 input"
 id: "pmid-39317847/PROMOTER-025"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter."
+description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: pCymRC, s0."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "AACAAACAGACAATCTGGTCTGTTTGTATTATGGAAAATTTTTCTGTATAATAGATTCAACAAACAGACAATCTGGTCTGTTTGTATTAT"
-length_bp: 90
+length_bp: "90"
 sequence_sha256: "85ef93cf7b660178f56ebcbbc21c6382531a3f83b6eb7a568ea7a6911bab40e5"
 aliases:
   - "pCymRC"
@@ -25,11 +25,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 15
+  - "paper-context-linked"
+occurrence_count: "15"
 genbank_feature_types:
   - "misc_feature"
   - "promoter"
 ---
+
 
 # R0 input
 

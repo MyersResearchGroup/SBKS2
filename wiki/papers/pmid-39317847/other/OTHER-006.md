@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AATAAACTTGACTAAAGATTCCTTTAGTAGATAATTTAAGTGTTCTTTAAT"
-length_bp: 51
+length_bp: "51"
 sequence_sha256: "ab5dfef6a6f528a5227dc31070bfe40c98cb1f8dd4e407645d9a921f058d7e1e"
 aliases: []
 genbank_files:
@@ -17,11 +17,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 2
+  - "paper-context-linked"
+occurrence_count: "2"
 genbank_feature_types:
   - "protein_bind"
 role: "protein_bind"
 ---
+
 
 # C2 repressor binding site
 

@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "TTGAGCAGACAACAACTTGCTGATTTAACAGGGGTTCCGTATGGCACGCTGAGTTACTATGAAAGTGGTCGTTCAACACCTCCAACAGATGTCATGATGAACATCCTGCAGACCCCACAATTCACCAAATACACTTTATGGTTCATGACCAATCAGATCGCTCCTGAGTCCGGGCAAATTGCGCCCGCTCTCGCACACTTTGGGCAAAACGAAACAACGTCGCCCCACTCCGGTCAAAAGACTGGTTAA"
-length_bp: 249
+length_bp: "249"
 sequence_sha256: "0d12b327abe3ecefb3e85661508ba6fb284d2652b4c6134f19b9973cf2adf0ca"
 aliases: []
 genbank_files:
@@ -28,11 +28,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 13
+  - "paper-context-linked"
+occurrence_count: "13"
 genbank_feature_types:
   - "variation"
 role: "variation"
 ---
+
 
 # vir 79 deletion
 

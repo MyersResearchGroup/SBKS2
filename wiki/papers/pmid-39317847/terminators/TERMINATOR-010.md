@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "TAGAGATCAAGCCTTAACGAACTAAGACCCCCGCACCGAAAGGTCCGGGGGTTTTTTTTGACCTTAAAAACATAACCGAGGAGCAGACA"
-length_bp: 89
+length_bp: "89"
 sequence_sha256: "72a223a6a920dd77347e609274782bf734817497109983de078bc86e3d88f47e"
 aliases: []
 genbank_files:
@@ -20,10 +20,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 5
+  - "paper-context-linked"
+occurrence_count: "5"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # terminator (ilv GEDA)
 

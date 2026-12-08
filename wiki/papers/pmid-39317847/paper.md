@@ -120,12 +120,13 @@ Paper-local wiki tree: `wiki/papers/pmid-39317847/`.
 | Folder | Status |
 |---|---|
 | `paper.md` | Ingested (this page) |
-| `plasmids/` | Inventory ingest: **70** pages from `plasmids.json` |
-| `promoters/`, `rbs/`, `cds/`, `terminators/`, `ncrna/`, `other/` | Inventory ingest: **143** parts (`cds` 37, `promoter` 27, `terminator` 12, `rbs` 2, `ncrna` 1, `other` ≥25 bp 64). Short `<25 bp` other features skipped. |
-| `proteins/`, `rna/`, `complexes/` | Not yet ingested |
-| `chassis/`, `media/`, `chemicals/` | Not yet ingested |
+| `plasmids/` | **70** inventory pages |
+| `promoters/`, `rbs/`, `cds/`, `terminators/`, `ncrna/`, `other/` | Inventory-derived parts (+ paper-context flags). |
+| `proteins/` | From Zenodo GenBank CDS `/translation` qualifiers. |
+| `complexes/` | Not populated (no independent complex table extracted yet). |
+| `chassis/`, `media/`, `chemicals/` | From paper Methods only. |
 
-Part/plasmid pages are inventory-derived (sequences from GenBank). Supplemental/paper narrative enrichment (activators, strain maps, Resources-quality descriptions) is still pending.
+Resources export (independent): `exports/pmid-39317847/Resources_from_wiki.xlsm`.
 
 Per `SCHEMA.md` / `AGENTS.md`, parts are **unique within this PMID only**; the same DNA may appear again under other papers as separate pages. Nucleic-acid `sequence` values must come from GenBank/inventory, not PDF OCR.
 

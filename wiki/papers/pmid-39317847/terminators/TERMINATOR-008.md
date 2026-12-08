@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "CAAATAAAACGAAAGGCTCAGTCGAAAGACTGGGCCTTTCGTTTTATCTGTTGTTTGTCGGTGAACGCTCTC"
-length_bp: 72
+length_bp: "72"
 sequence_sha256: "094de0919984d02e07a0433eec806be8a6a3ea0a5faa9c1a0114c81989978ed1"
 aliases: []
 genbank_files:
@@ -42,10 +42,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 28
+  - "paper-context-linked"
+occurrence_count: "28"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # rrnB T1 terminator
 

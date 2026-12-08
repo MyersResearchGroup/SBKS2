@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AGTCATAAGTCTGGGCTAAGCCCACTGATGAGTCGCTGAAATGCGACGAAACTTATGACCTCTACAAATAATTTTGTTTAA"
-length_bp: 81
+length_bp: "81"
 sequence_sha256: "cae3a52c5febd08c5e78e9cd837a0415a176e61adf062c89b95ebbaae915b97a"
 aliases: []
 genbank_files:
@@ -39,11 +39,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 24
+  - "paper-context-linked"
+occurrence_count: "24"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # PlmJ
 

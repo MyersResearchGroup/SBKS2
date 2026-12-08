@@ -1,14 +1,14 @@
 ---
 name: "pWphi (Pr218)"
 id: "pmid-39317847/PROMOTER-024"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter."
+description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter. Also annotated as: pWphi."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TCCTATAAGGACACGCATTTGACAGTAACCTATTGGTGACTTATATTCCCGTCAAAAGGTTGTGTATTGGTGACCTT"
-length_bp: 77
+length_bp: "77"
 sequence_sha256: "6017757881514fefcc4f1918cff5fa1ea149b101c996186ddcf6c8cf1bd7839f"
 aliases:
   - "pWphi"
@@ -42,10 +42,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 26
+  - "paper-context-linked"
+occurrence_count: "26"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # pWphi (Pr218)
 

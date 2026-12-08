@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "ATTCTCACCAATAAAAAACGCCCGGCGGCAACCGAGCGTTCTGAACAAATCCAGATGGAGTTCTGAGGTCATTACTGGATCTATCAACAGGAGTC"
-length_bp: 95
+length_bp: "95"
 sequence_sha256: "f82bed76cf7232b85c13c42ff18e2c8d8388442d32b862f3e6eb8745f6bd3d99"
 aliases: []
 genbank_files:
@@ -77,10 +77,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 62
+  - "paper-context-linked"
+occurrence_count: "62"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # lambda t0 terminator
 

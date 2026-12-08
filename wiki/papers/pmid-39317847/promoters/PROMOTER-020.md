@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTGCAAAAACTTTCAGTTCAACCATAAT"
-length_bp: 28
+length_bp: "28"
 sequence_sha256: "26dda02ab8aaa5d6c5829e0d1b41047ed556c314e5d67a15a57343160fb56749"
 aliases: []
 genbank_files:
@@ -41,10 +41,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 26
+  - "paper-context-linked"
+occurrence_count: "26"
 genbank_feature_types:
   - "regulatory"
 ---
+
 
 # pR; putative major rightward promoter
 

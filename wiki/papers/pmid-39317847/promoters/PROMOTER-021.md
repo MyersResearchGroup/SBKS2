@@ -1,14 +1,14 @@
 ---
 name: "pTet promoter"
 id: "pmid-39317847/PROMOTER-021"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter, misc_feature."
+description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter, misc_feature. Also annotated as: t0."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTTTTTCCCTATCAGTGATAGAGATTGACATCCCTATCAGTGATAGAGATAATGAGCAC"
-length_bp: 59
+length_bp: "59"
 sequence_sha256: "8a5cd3af8bc4a32eed6b4d2126de6f373acd0fcf72669a5d12305e44b2285e4c"
 aliases:
   - "t0"
@@ -30,11 +30,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 15
+  - "paper-context-linked"
+occurrence_count: "15"
 genbank_feature_types:
   - "promoter"
   - "misc_feature"
 ---
+
 
 # pTet promoter
 

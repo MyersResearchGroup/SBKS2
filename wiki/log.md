@@ -20,3 +20,11 @@ Append-only record of ingest and lint operations.
 - Created **143** part pages: cds 37, promoters 27, terminators 12, rbs 2, ncrna 1, other 64 (≥25 bp). Skipped 118 short `other` features (<25 bp).
 - Rewrote `wiki/index.md` catalog for this paper’s pages.
 - Updated `paper.md` library status. Narrative enrichment from supplemental/paper still pending (`narrative-enrichment-pending` flags).
+
+
+## 2026-12-08 — independent enrich + Resources export (`pmid-39317847`)
+
+- Removed all use of external hand-curated Excel; pipeline uses paper Methods/text + Zenodo GenBank/inventory only.
+- Context pages: chassis 3, media 2, chemicals 16.
+- Protein pages from GenBank CDS `/translation`: 28.
+- Exported `exports/pmid-39317847/Resources_from_wiki.xlsm`.

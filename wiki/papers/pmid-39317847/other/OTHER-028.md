@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "ACAAAATTATTTGTAGAGGCTGTTTCGTCCTCACGGACTCATCAGACCGGAAAGCACATCCGGT"
-length_bp: 64
+length_bp: "64"
 sequence_sha256: "79c75c7230b8783658884669125d9e452797eeda0d41678cef144ecd2fcf8f18"
 aliases: []
 genbank_files:
@@ -16,11 +16,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 1
+  - "paper-context-linked"
+occurrence_count: "1"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # multiple hairpins
 

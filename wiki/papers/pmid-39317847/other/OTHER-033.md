@@ -1,14 +1,14 @@
 ---
 name: "pCin unit"
 id: "pmid-39317847/OTHER-033"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature. Also annotated as: in117, pCin, in23, in91, in20."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "GAATCGCACCAAGACAGGTTTGTCCACCCTTTGTGCGTCCAAACGGACGCACGGCGCTCTAAAGCGGGTCGCGATCTTTCAGATTCGCTCCTCGCGCTTTCAGTCTTTGTTTTGGCGCATGTCGTTATCGCAAAACCGCTGCACACTTTTGCGCGACATGCTCTGATCCCCCTCATCTGGGGGGGCCTATCTGAGGGAATTTCCGATCCGGCTCGCCTGAACCATTCTGCTTTCCACGAACTTGAAAACGCT"
-length_bp: 252
+length_bp: "252"
 sequence_sha256: "f778cef6b0b9378579e367df2a1c73c8bcff2a5ee80a84196bc926e19e6d3e67"
 aliases:
   - "in117"
@@ -30,11 +30,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 18
+  - "paper-context-linked"
+occurrence_count: "18"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # pCin unit
 

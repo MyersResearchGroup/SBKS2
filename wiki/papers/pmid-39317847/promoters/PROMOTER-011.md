@@ -1,14 +1,14 @@
 ---
 name: "Pe supposedly"
 id: "pmid-39317847/PROMOTER-011"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter, misc_feature."
+description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter, misc_feature. Also annotated as: oAJM.479."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "CAT"
-length_bp: 3
+length_bp: "3"
 sequence_sha256: "15b89a569474240a616f9a94dd045b2711d445dde955b62bf4b8f2a2afaf0f6b"
 aliases:
   - "oAJM.479"
@@ -25,11 +25,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 9
+  - "paper-context-linked"
+occurrence_count: "9"
 genbank_feature_types:
   - "promoter"
   - "misc_feature"
 ---
+
 
 # Pe supposedly
 

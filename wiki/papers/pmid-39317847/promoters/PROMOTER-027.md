@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "CATTTGACAGTAACCTATTGGTGACTTATATT"
-length_bp: 32
+length_bp: "32"
 sequence_sha256: "7760b20229b3b340edcd4fca322c335e20f93379332c5dec58ec696e8d699949"
 aliases: []
 genbank_files:
@@ -31,10 +31,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 16
+  - "paper-context-linked"
+occurrence_count: "16"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # Wphi Pe supposedly
 

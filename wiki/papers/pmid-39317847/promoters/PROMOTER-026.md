@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTGACAATTAATCATCGGCTCGTATAATG"
-length_bp: 29
+length_bp: "29"
 sequence_sha256: "54933d0cd2500b5c04a28f355478e165bbdcc34e0e6d1d45875dfdd9da44fa4c"
 aliases: []
 genbank_files:
@@ -26,10 +26,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 13
+  - "paper-context-linked"
+occurrence_count: "13"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # tac promoter
 

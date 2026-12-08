@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "ncrna"
 sequence: "CTGTCACCGGATGTGCTTTCCGGTCTGATGAGTCCGTGAGGACGAAACAG"
-length_bp: 50
+length_bp: "50"
 sequence_sha256: "7e4779818b9d044e97f5fce7942a5c58158c7119ecc558d3238105ad04e0c78c"
 aliases: []
 genbank_files:
@@ -20,10 +20,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 5
+  - "paper-context-linked"
+occurrence_count: "5"
 genbank_feature_types:
   - "misc_RNA"
 ---
+
 
 # sTRSV HHRz
 

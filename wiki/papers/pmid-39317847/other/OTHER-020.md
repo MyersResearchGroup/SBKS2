@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "CGGCCAGCCTCGCAGAGCAGGATTCCCGTTGAGCACCGCCAGGTGCGAATAAGGGACAGTGAAGAAGGAACACCCGCTCGCGGGTGGGCCTACTTCACCTATCCTGCCC"
-length_bp: 109
+length_bp: "109"
 sequence_sha256: "bcd71af6049b8e404a25b0dcbcab3b880697922134c8f324c8a6eaf922ce475f"
 aliases: []
 genbank_files:
@@ -18,11 +18,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 3
+  - "paper-context-linked"
+occurrence_count: "3"
 genbank_feature_types:
   - "oriT"
 role: "oriT"
 ---
+
 
 # incP origin of transfer
 

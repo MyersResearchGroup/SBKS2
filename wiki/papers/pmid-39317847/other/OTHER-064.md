@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "GATCTCAAGTACTGTTAGTTTAGATGTA"
-length_bp: 28
+length_bp: "28"
 sequence_sha256: "331975f65282a9dd15b6a3e532188f6418e5cb8ac841e925860f37d3ba8cdfcf"
 aliases: []
 genbank_files:
@@ -23,11 +23,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 7
+  - "paper-context-linked"
+occurrence_count: "7"
 genbank_feature_types:
   - "variation"
 role: "variation"
 ---
+
 
 # vir24 deletion
 
