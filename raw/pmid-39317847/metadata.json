@@ -29,6 +29,16 @@
     "local_directory": "zenodo-13247698",
     "manifest": "zenodo-13247698/MANIFEST.json"
   },
+  "inventory": {
+    "directory": "inventory",
+    "generated_by": "scripts/parse_genbank_inventory.py",
+    "files": [
+      "inventory/plasmids.json",
+      "inventory/unique_parts.json",
+      "inventory/summary.json"
+    ],
+    "optional_full_dump": "inventory/features.json (gitignored; generate with --full)"
+  },
   "files": {
     "paper.pdf": {
       "description": "Main article PDF",
@@ -45,6 +55,7 @@
   },
   "notes": [
     "Immutable raw sources for the SBKS2 pilot paper. Do not edit these files in place.",
-    "Zenodo GenBank files downloaded and MD5-verified against the Zenodo API checksums; see zenodo-13247698/MANIFEST.json."
+    "Zenodo GenBank files downloaded and MD5-verified against the Zenodo API checksums; see zenodo-13247698/MANIFEST.json.",
+    "GenBank feature inventory is derived (deterministic parse); regenerate with scripts/parse_genbank_inventory.py."
   ]
 }
