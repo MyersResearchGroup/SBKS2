@@ -1,0 +1,47 @@
+{
+  "pmid": "39317847",
+  "doi": "10.1038/s41589-024-01730-1",
+  "title": "Partitioning of a 2-bit hash function across 66 communicating cells",
+  "journal": "Nature Chemical Biology",
+  "authors": [
+    "Jai P. Padmakumar",
+    "Jessica J. Sun",
+    "William Cho",
+    "Yangruirui Zhou",
+    "Christopher Krenz",
+    "Woo Zhong Han",
+    "Douglas Densmore",
+    "Eduardo D. Sontag",
+    "Christopher A. Voigt"
+  ],
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39317847/",
+  "zenodo": {
+    "record_id": "13247698",
+    "doi": "10.5281/zenodo.13247698",
+    "url": "https://zenodo.org/records/13247698",
+    "title": "Subcircuit genome files",
+    "license": "CC-BY-4.0",
+    "expected_file_count": 70,
+    "file_pattern": "plJAI*.gb",
+    "download_status": "pending",
+    "local_directory": "zenodo-13247698"
+  },
+  "files": {
+    "paper.pdf": {
+      "description": "Main article PDF",
+      "bytes": 2941909,
+      "md5": "03bd769809f865ba589d0b0f906e78be",
+      "sha256": "d8edc5d33988e781b67c63fd2d25dd7cddaa22059bb6d00fb1cf1a29779dc2d5"
+    },
+    "supplemental.pdf": {
+      "description": "Supplemental information PDF",
+      "bytes": 17758435,
+      "md5": "6f1788b2c2a464fd9ab15284d6357125",
+      "sha256": "12e0d2bb7563809a4c842bc7784f1a969d24e9e19301361b9bfb55db09247509"
+    }
+  },
+  "notes": [
+    "Immutable raw sources for the SBKS2 pilot paper. Do not edit these files in place.",
+    "Zenodo GenBank downloads are intentionally deferred to the next step."
+  ]
+}
