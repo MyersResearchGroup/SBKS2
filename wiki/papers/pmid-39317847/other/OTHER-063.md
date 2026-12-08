@@ -1,14 +1,14 @@
 ---
 name: "vir22 deletion/insertion"
 id: "pmid-39317847/OTHER-063"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: variation."
+description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: variation. Also annotated as: vir94 deletion/insertion."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "TTGACATGGTGTTTAGATCTCAAGTACTGTTAGTTTAGATGTA"
-length_bp: 43
+length_bp: "43"
 sequence_sha256: "97e08a985b5b108452fa5d4236227ec80acf5f9b3f84b43337ec374b1ed0a3d9"
 aliases:
   - "vir94 deletion/insertion"
@@ -24,11 +24,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 14
+  - "paper-context-linked"
+occurrence_count: "14"
 genbank_feature_types:
   - "variation"
 role: "variation"
 ---
+
 
 # vir22 deletion/insertion
 

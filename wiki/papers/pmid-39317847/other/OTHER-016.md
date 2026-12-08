@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "GAAGTTCCTATTCCGAAGTTCCTATTCTCTAGAAAGTATAGGAACTTC"
-length_bp: 48
+length_bp: "48"
 sequence_sha256: "fe02c293bdb6b7c7c9927d3eaa07823a32c22057b4c92e564a608471cfb72180"
 aliases: []
 genbank_files:
@@ -78,11 +78,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 62
+  - "paper-context-linked"
+occurrence_count: "62"
 genbank_feature_types:
   - "protein_bind"
 role: "protein_bind"
 ---
+
 
 # FRT
 

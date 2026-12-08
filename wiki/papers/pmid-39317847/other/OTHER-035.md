@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AGGCGGTAATACGGTTATCCACAGAATC"
-length_bp: 28
+length_bp: "28"
 sequence_sha256: "07af7df4e55a6755e2a0ee758c71b340e43c05b6f7be8ee5805f02dbda7d956c"
 aliases: []
 genbank_files:
@@ -78,11 +78,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 62
+  - "paper-context-linked"
+occurrence_count: "62"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # pOR10 ori Seq - F
 

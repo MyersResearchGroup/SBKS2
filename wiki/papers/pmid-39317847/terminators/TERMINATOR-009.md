@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "GGCTCACCTTCGGGTGGGCCTTTCTGCG"
-length_bp: 28
+length_bp: "28"
 sequence_sha256: "4a44983c7a6aea560e5fbeec0fd599044787e390420c35c7f971e253e304e6c0"
 aliases: []
 genbank_files:
@@ -34,10 +34,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 20
+  - "paper-context-linked"
+occurrence_count: "20"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # T7Te terminator
 

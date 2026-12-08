@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "GCGGAGAAAAGGTCCGAAAATTCGGACCCGATGGAATTGGATAAAAAAAGGCCCCTGTTGAAATTGCAGGGGCCTGGTACGAGCA"
-length_bp: 85
+length_bp: "85"
 sequence_sha256: "785f855dd82bf08c562c3d43fd51e51f74e13b24b2f21823a8fa09078fcf4c1e"
 aliases: []
 genbank_files:
@@ -17,10 +17,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 2
+  - "paper-context-linked"
+occurrence_count: "2"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # DT65
 

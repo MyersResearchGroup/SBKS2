@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AGTTGTCAGCCACTGTGCTTGTGGCTCTGATGAGACGGTGACGTCGAAACAACCTCTACAAATAATTTTGTTTAA"
-length_bp: 75
+length_bp: "75"
 sequence_sha256: "3420f99ddb8e9e8afb996918b76754d4d4ef21a68f75b1d67f40e36c187e0d32"
 aliases: []
 genbank_files:
@@ -20,11 +20,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 5
+  - "paper-context-linked"
+occurrence_count: "5"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # ribozyme (RiboJ71)
 

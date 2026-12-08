@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "AGAAACCAATTGTCCATATTGCATCAGACATTGCCGTCACTGCGTCTTTTACTGGCTCTTCTCGCTAACCAAACCGGTAACCCCGCTTATTAAAAGCATTCTGTAACAAAGCGGGACCAAAGCCATGACAAAAACGCGTAACAAAAGTGTCTATAATCACGGCAGAAAAGTCCACATTGATTATTTGCACGGCGTCACACTTTGCTATGCCATAGCATTTTTATCCATAAGATTAGCGGATCCTACCTGACGCTTTTTATCGCAACTCTCTACTGTTTCTCCAT"
-length_bp: 284
+length_bp: "284"
 sequence_sha256: "1d0f30e3d817ace9b1510cb14e115eb82056e911bb66797d95b3c74acd47700a"
 aliases: []
 genbank_files:
@@ -16,10 +16,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 1
+  - "paper-context-linked"
+occurrence_count: "1"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # araBAD promoter
 

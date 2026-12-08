@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "GTAATCGTTAATCCGCAAATAACGTAAAAACCCGCTTCGGCGGGTTTTTTTATGGGGGGAGTTTAGGGAAAGAGCATTTGTCA"
-length_bp: 83
+length_bp: "83"
 sequence_sha256: "5aa8d8e379cc3fcd01fd8a62f2929deebdbbdfeb21644e2ecbb0953b263e9766"
 aliases: []
 genbank_files:
@@ -24,10 +24,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 9
+  - "paper-context-linked"
+occurrence_count: "9"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # terminator (rpoC)
 

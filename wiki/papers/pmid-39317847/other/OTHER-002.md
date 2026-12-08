@@ -1,14 +1,14 @@
 ---
 name: "attP5 site"
 id: "pmid-39317847/OTHER-002"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature. Also annotated as: attp5."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "CCCTAATACGCAAGTCGATAACTCTCCTGGGAGCGTTGACAACTTGCGCACCCTGATCTG"
-length_bp: 60
+length_bp: "60"
 sequence_sha256: "b70c80951a9c53752524b2e77e3464b4c2985c43ff34e9a567baab2335f6f28c"
 aliases:
   - "attp5"
@@ -28,11 +28,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 12
+  - "paper-context-linked"
+occurrence_count: "12"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # attP5 site
 

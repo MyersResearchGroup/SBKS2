@@ -1,14 +1,14 @@
 ---
 name: "insulator (RiboJ)"
 id: "pmid-39317847/OTHER-022"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature. Also annotated as: RiboJ."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "TTAAACAAAATTATTTGTAGAGGCTGTTTCGTCCTCACGGACTCATCAGACCGGAAAGCACATCCGGTGACAGCT"
-length_bp: 75
+length_bp: "75"
 sequence_sha256: "33d503a802246b2ad901dfdc3c5ce2332590afbed5b63a0f0bef2c992af1215c"
 aliases:
   - "RiboJ"
@@ -19,11 +19,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 4
+  - "paper-context-linked"
+occurrence_count: "4"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # insulator (RiboJ)
 

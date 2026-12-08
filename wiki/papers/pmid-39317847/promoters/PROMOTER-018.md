@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTGACTATTTTACCTCTGGCGGTGATAAT"
-length_bp: 29
+length_bp: "29"
 sequence_sha256: "b3cb729c990df22f5bab068ac2dcd13da067f8b67c1ab38b4b3873f6a802c5fb"
 aliases: []
 genbank_files:
@@ -28,10 +28,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 13
+  - "paper-context-linked"
+occurrence_count: "13"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # Pr
 

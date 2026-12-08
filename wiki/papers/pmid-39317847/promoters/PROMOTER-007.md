@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTGACGGCTAGCTCAGTCCTAGGTACAGTGCTAGC"
-length_bp: 35
+length_bp: "35"
 sequence_sha256: "b95f3c79165567c1bb4a5262e4c83503f313ac6a1970a57b4812e1f86d43644b"
 aliases: []
 genbank_files:
@@ -21,10 +21,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 6
+  - "paper-context-linked"
+occurrence_count: "6"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # J23100
 

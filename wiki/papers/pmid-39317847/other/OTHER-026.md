@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "GGATCCGAATTCGAGCTCCGTCGACACTAGTGCGGCCGCACTCGAG"
-length_bp: 46
+length_bp: "46"
 sequence_sha256: "141640768b15b281316bbdf6cbd029f8f71ea1f943a7c479f3365e3d0073848c"
 aliases: []
 genbank_files:
@@ -78,11 +78,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 62
+  - "paper-context-linked"
+occurrence_count: "62"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # MCS
 

@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "TGTTGACAATTAATCATCGGCTCGTATAATGTGTGGAATTGTGAGCGCTCACAATT"
-length_bp: 56
+length_bp: "56"
 sequence_sha256: "970e2cdd6f9cb9ca20c5f221fbaea2d509ea483edf568f7cf3347a4b34d4e49b"
 aliases: []
 genbank_files:
@@ -26,11 +26,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 13
+  - "paper-context-linked"
+occurrence_count: "13"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # pTac Minimal Promoter
 

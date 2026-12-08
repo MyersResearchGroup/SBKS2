@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "AGCTGTCACCGGATGTGCTTTCCGGTCTGATGAGTCCGTGAGGACGAAACAGCCTCTACAAATAATTTTGTTTAA"
-length_bp: 75
+length_bp: "75"
 sequence_sha256: "68258621671c81b810f8e384a67731cf0bcc969aea2646af94eeb60bf7b39647"
 aliases: []
 genbank_files:
@@ -49,11 +49,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 35
+  - "paper-context-linked"
+occurrence_count: "35"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # insulator (RiboJ)
 

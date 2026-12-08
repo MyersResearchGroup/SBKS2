@@ -1,14 +1,14 @@
 ---
 name: "AmpR promoter"
 id: "pmid-39317847/PROMOTER-002"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter, misc_feature."
+description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter, misc_feature. Also annotated as: AmpR_Prom."
 data_source: "Zenodo 10.5281/zenodo.13247698"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "CGCGGAACCCCTATTTGTTTATTTTTCTAAATACATTCAAATATGTATCCGCTCATGAGACAATAACCCTGATAAATGCTTCAATAATATTGAAAAAGGAAGAGT"
-length_bp: 105
+length_bp: "105"
 sequence_sha256: "75c90811bec27a33712ddd421e7fc02d87339de48603b40eed8ee54e2207cc27"
 aliases:
   - "AmpR_Prom"
@@ -24,11 +24,13 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 8
+  - "paper-context-linked"
+occurrence_count: "8"
 genbank_feature_types:
   - "promoter"
   - "misc_feature"
 ---
+
 
 # AmpR promoter
 

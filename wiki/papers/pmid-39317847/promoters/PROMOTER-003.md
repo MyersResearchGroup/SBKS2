@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTTGTTTATTTTTCTAAATACATTCAAATATGTATCCGCTCATGAGACAATAACCCTGATAAATGCTTCAATAATATTGAAAAAGGAAGAGT"
-length_bp: 92
+length_bp: "92"
 sequence_sha256: "cc1134a78260811c2746a2d1142a2f8f44f75638088ff63c284b77c95b88ef07"
 aliases: []
 genbank_files:
@@ -65,10 +65,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 50
+  - "paper-context-linked"
+occurrence_count: "50"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # AmpR promoter
 

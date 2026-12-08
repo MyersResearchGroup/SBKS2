@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "other"
 sequence: "TGGTTCCAAAGCCAGATACTAAGGAGGTCCC"
-length_bp: 31
+length_bp: "31"
 sequence_sha256: "e08bca179e0f7738863d51cfd012bf0503c0731b3d27d9f377a591470da5bac7"
 aliases: []
 genbank_files:
@@ -30,11 +30,13 @@ flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
   - "short-other-feature"
-occurrence_count: 16
+  - "paper-context-linked"
+occurrence_count: "16"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
 
 # CHRBS3
 

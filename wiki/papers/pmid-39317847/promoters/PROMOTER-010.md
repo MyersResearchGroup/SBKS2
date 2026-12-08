@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "TTGACAGCTTATCATCGATAAACTGTAAT"
-length_bp: 29
+length_bp: "29"
 sequence_sha256: "4ea7a49fadd6390ec850057961d76d4ce4d7ad32324c794fe2fa890258e1bdc8"
 aliases: []
 genbank_files:
@@ -27,10 +27,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 12
+  - "paper-context-linked"
+occurrence_count: "12"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # Pcon promoter
 

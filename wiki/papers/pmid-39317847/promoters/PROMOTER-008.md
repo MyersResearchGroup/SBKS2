@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "promoter"
 sequence: "ATTGTCAGAAATGGCACTTGCAAAAACTTTCAGTTCAACCATAATACGTACTGAAAGTACGAAAAAGG"
-length_bp: 68
+length_bp: "68"
 sequence_sha256: "cab17cb90f8e0b9dc607392196447b7f7a0fbba25a3767e10cf61205c68f2f1a"
 aliases: []
 genbank_files:
@@ -41,10 +41,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 26
+  - "paper-context-linked"
+occurrence_count: "26"
 genbank_feature_types:
   - "promoter"
 ---
+
 
 # p933W
 

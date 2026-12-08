@@ -8,7 +8,7 @@ doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
 resources_tab: "terminator"
 sequence: "AGTGAAAAGAAAAAAGGCCGCAGAGCGGCCTTTTTAGTTAGATC"
-length_bp: 44
+length_bp: "44"
 sequence_sha256: "93f46059291f0bdf71b6e97fdbad4998c1550598f7bcbef51b37514cb6d67307"
 aliases: []
 genbank_files:
@@ -16,10 +16,12 @@ genbank_files:
 flags:
   - "inventory-derived"
   - "narrative-enrichment-pending"
-occurrence_count: 1
+  - "paper-context-linked"
+occurrence_count: "1"
 genbank_feature_types:
   - "terminator"
 ---
+
 
 # ECK120017009
 
