@@ -1,8 +1,8 @@
 ---
-name: "R0 input"
+name: "CymRC"
 id: "pmid-39317847/PROMOTER-025"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: pCymRC, s0."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `CymRC` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `CymRC` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `CymRC` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: pCymRC, s0."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
@@ -11,6 +11,7 @@ sequence: "AACAAACAGACAATCTGGTCTGTTTGTATTATGGAAAATTTTTCTGTATAATAGATTCAACAAACAGAC
 length_bp: "90"
 sequence_sha256: "85ef93cf7b660178f56ebcbbc21c6382531a3f83b6eb7a568ea7a6911bab40e5"
 aliases:
+  - "R0 input"
   - "pCymRC"
   - "s0"
 genbank_files:
@@ -23,14 +24,17 @@ genbank_files:
   - "plJAI603.gb"
   - "plJAI615.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "15"
 genbank_feature_types:
   - "misc_feature"
   - "promoter"
 ---
+
+
+
 
 
 # R0 input

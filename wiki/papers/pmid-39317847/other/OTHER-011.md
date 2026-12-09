@@ -1,12 +1,12 @@
 ---
 name: "DT19"
 id: "pmid-39317847/OTHER-011"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `DT19` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `DT19` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `DT19` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
-resources_tab: "other"
+resources_tab: "terminator"
 sequence: "TTCAGCCAAAAAACTTAAGACCGCCGGTCTTGTCCACTACCTTGCAGTAATGCGGTGGACAGGATCGGCGGTTTTCTTTTCTCTTCTCAACTCGGTACCAAAGACGAACAATAAGACGCTGAAAAGCGTCTTTTTTCGTTTTGGTCC"
 length_bp: "147"
 sequence_sha256: "b8ce94f9594a72ed9e28bc9a4d0bcc55a36fa2dc51dd8c3a9805f9342ee7d3ae"
@@ -55,14 +55,17 @@ genbank_files:
   - "plJAI628.gb"
   - "plJAI652.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "42"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
+
+
 
 
 # DT19

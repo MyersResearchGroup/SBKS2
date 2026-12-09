@@ -1,8 +1,8 @@
 ---
-name: "insulator (RiboJ)"
+name: "RiboJ"
 id: "pmid-39317847/OTHER-023"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `RiboJ` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `RiboJ` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `RiboJ` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
@@ -10,7 +10,8 @@ resources_tab: "other"
 sequence: "AGCTGTCACCGGATGTGCTTTCCGGTCTGATGAGTCCGTGAGGACGAAACAGCCTCTACAAATAATTTTGTTTAA"
 length_bp: "75"
 sequence_sha256: "68258621671c81b810f8e384a67731cf0bcc969aea2646af94eeb60bf7b39647"
-aliases: []
+aliases:
+  - "insulator (RiboJ)"
 genbank_files:
   - "plJAI242.gb"
   - "plJAI483.gb"
@@ -47,14 +48,17 @@ genbank_files:
   - "plJAI627.gb"
   - "plJAI650.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "35"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
+
+
 
 
 # insulator (RiboJ)

@@ -1,16 +1,17 @@
 ---
-name: "R6K ori"
+name: "R6K"
 id: "pmid-39317847/OTHER-041"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `R6K` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `R6K` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `R6K` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
-resources_tab: "other"
+resources_tab: "cds"
 sequence: "TGATTCGCACGGGCCCATGGCTAATTCCCATGTCAGCCGTTAAGTGTTCCTGTGTCACTCAAAATTGCTTTGAGAGGCTCTAAGGGCTTCTCAGTGCGTTACATCCCTGGCTTGTTGTCCACAACCGTTAAACCTTAAAAGCTTTAAAAGCCTTATATATTCTTTTTTTTCTTATAAAACTTAAAACCTTAGAGGCTATTTAAGTTGCTGATTTATATTAATTTTATTGTTCAAACATGAGAGCTTAGTACGTGAAACATGAGAGCTTAGTACGTTAGCCATGAGAGCTTAGTACGTTAGCCATGAGGGTTTAGTTCGTTAAACATGAGAGCTTAGTACGTTAAACATGAGAGCTTAGTACGTGAAACATGAGAGCTTAGTACGTACTATCAACAGGTTGAACTGCTGATCTTCAGATCCTCTACGCCGGACGCATCGTGGCCGGATCTT"
 length_bp: "450"
 sequence_sha256: "16611e33b536faf3c12eed46fce52fa436e433e7c41e334304684fdf8b2dcfc0"
-aliases: []
+aliases:
+  - "R6K ori"
 genbank_files:
   - "plJAI242.gb"
   - "plJAI477.gb"
@@ -75,14 +76,17 @@ genbank_files:
   - "plJAI652.gb"
   - "plJAI667.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "62"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
+
+
 
 
 # R6K ori

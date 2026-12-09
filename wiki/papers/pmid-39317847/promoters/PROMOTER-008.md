@@ -1,8 +1,8 @@
 ---
-name: "p933W"
+name: "PJR7"
 id: "pmid-39317847/PROMOTER-008"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `PJR7` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `PJR7` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `PJR7` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: promoter."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
@@ -10,7 +10,9 @@ resources_tab: "promoter"
 sequence: "ATTGTCAGAAATGGCACTTGCAAAAACTTTCAGTTCAACCATAATACGTACTGAAAGTACGAAAAAGG"
 length_bp: "68"
 sequence_sha256: "cab17cb90f8e0b9dc607392196447b7f7a0fbba25a3767e10cf61205c68f2f1a"
-aliases: []
+aliases:
+  - "p933W"
+  - "CI"
 genbank_files:
   - "plJAI477.gb"
   - "plJAI484.gb"
@@ -39,13 +41,18 @@ genbank_files:
   - "plJAI627.gb"
   - "plJAI667.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "26"
 genbank_feature_types:
   - "promoter"
+repressors:
+  - "JR7"
 ---
+
+
+
 
 
 # p933W

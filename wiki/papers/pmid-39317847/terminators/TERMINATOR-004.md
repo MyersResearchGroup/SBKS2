@@ -1,8 +1,8 @@
 ---
 name: "ECK120017009"
 id: "pmid-39317847/TERMINATOR-004"
-description: "Inventory-derived terminator feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: terminator."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `ECK120017009` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `ECK120017009` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `ECK120017009` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived terminator feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: terminator."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
@@ -15,13 +15,16 @@ genbank_files:
   - "plJAI530.gb"
   - "plJAI531.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "2"
 genbank_feature_types:
   - "terminator"
 ---
+
+
+
 
 
 # ECK120017009

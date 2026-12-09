@@ -1,0 +1,112 @@
+---
+name: "ECK120029600"
+id: "pmid-39317847/TERMINATOR-015"
+description: "Named `ECK120029600` from Supplemental Table 11; sequence confirmed as substring in Zenodo GenBank construct(s)."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed"
+pubmed_id: "39317847"
+doi: "10.1038/s41589-024-01730-1"
+source_organism: "Synthetic"
+resources_tab: "terminator"
+sequence: "TCAGCCAAAAAACTTAAGACCGCCGGTCTTGTCCACTACCTTGCAGTAATGCGGTGGACAGGATCGGCGGTTTTCTTTTCTCTTCTCAA"
+length_bp: 89
+sequence_sha256: "a649ca6c1fa2d2bea9a98d3dfacacb469c267a5ab2aa70aee25e459a7d7062fc"
+aliases: []
+genbank_files:
+  - "plJAI242.gb"
+  - "plJAI477.gb"
+  - "plJAI478.gb"
+  - "plJAI483.gb"
+  - "plJAI484.gb"
+  - "plJAI485.gb"
+  - "plJAI486.gb"
+  - "plJAI487.gb"
+  - "plJAI488.gb"
+  - "plJAI492.gb"
+  - "plJAI493.gb"
+  - "plJAI494.gb"
+  - "plJAI495.gb"
+  - "plJAI496.gb"
+  - "plJAI500.gb"
+  - "plJAI501.gb"
+  - "plJAI506.gb"
+  - "plJAI508.gb"
+  - "plJAI509.gb"
+  - "plJAI510.gb"
+  - "plJAI511.gb"
+  - "plJAI512.gb"
+  - "plJAI513.gb"
+  - "plJAI531.gb"
+  - "plJAI545.gb"
+  - "plJAI546.gb"
+  - "plJAI547.gb"
+  - "plJAI548.gb"
+  - "plJAI549.gb"
+  - "plJAI550.gb"
+  - "plJAI551.gb"
+  - "plJAI561.gb"
+  - "plJAI562.gb"
+  - "plJAI563.gb"
+  - "plJAI564.gb"
+  - "plJAI565.gb"
+  - "plJAI603.gb"
+  - "plJAI604.gb"
+  - "plJAI605.gb"
+  - "plJAI611.gb"
+  - "plJAI612.gb"
+  - "plJAI627.gb"
+  - "plJAI628.gb"
+  - "plJAI652.gb"
+flags:
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
+  - "added-from-supplemental-table-11"
+---
+
+# ECK120029600
+
+Supplemental Table 11 part. Sequence confirmed in GenBank files:
+
+- `plJAI242.gb`
+- `plJAI477.gb`
+- `plJAI478.gb`
+- `plJAI483.gb`
+- `plJAI484.gb`
+- `plJAI485.gb`
+- `plJAI486.gb`
+- `plJAI487.gb`
+- `plJAI488.gb`
+- `plJAI492.gb`
+- `plJAI493.gb`
+- `plJAI494.gb`
+- `plJAI495.gb`
+- `plJAI496.gb`
+- `plJAI500.gb`
+- `plJAI501.gb`
+- `plJAI506.gb`
+- `plJAI508.gb`
+- `plJAI509.gb`
+- `plJAI510.gb`
+- `plJAI511.gb`
+- `plJAI512.gb`
+- `plJAI513.gb`
+- `plJAI531.gb`
+- `plJAI545.gb`
+- `plJAI546.gb`
+- `plJAI547.gb`
+- `plJAI548.gb`
+- `plJAI549.gb`
+- `plJAI550.gb`
+- `plJAI551.gb`
+- `plJAI561.gb`
+- `plJAI562.gb`
+- `plJAI563.gb`
+- `plJAI564.gb`
+- `plJAI565.gb`
+- `plJAI603.gb`
+- `plJAI604.gb`
+- `plJAI605.gb`
+- `plJAI611.gb`
+- `plJAI612.gb`
+- `plJAI627.gb`
+- `plJAI628.gb`
+- `plJAI652.gb`

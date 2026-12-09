@@ -28,3 +28,11 @@ Append-only record of ingest and lint operations.
 - Context pages: chassis 3, media 2, chemicals 16.
 - Protein pages from GenBank CDS `/translation`: 28.
 - Exported `exports/pmid-39317847/Resources_from_wiki.xlsm`.
+
+## 2026-12-09 — supplemental naming priority (`pmid-39317847`)
+
+- Updated AGENTS/SCHEMA: supplemental tiers 1–3 for names/biology; GenBank confirmation-only for sequences (labels → aliases).
+- Added `scripts/apply_supplemental_names.py` to parse Supplemental Tables 1 & 11 and remap wiki part names by sequence match.
+- Applied supplemental names: 64 existing parts renamed/confirmed; 25 GenBank-confirmed supplemental parts added (promoters/RBS/terminators/CDS).
+- Table 1 JR↔PJR repressors linked on matching promoters; GenBank labels retained as aliases.
+- Re-exported `exports/pmid-39317847/Resources_from_wiki.xlsm`

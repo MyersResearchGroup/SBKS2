@@ -1,16 +1,17 @@
 ---
-name: "pRpa unit"
+name: "Rpa*A"
 id: "pmid-39317847/OTHER-036"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature. Also annotated as: in37, in14."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `Rpa*A` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `Rpa*A` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `Rpa*A` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature. Also annotated as: in37, in14."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
-resources_tab: "other"
+resources_tab: "promoter"
 sequence: "GCTTAACGATCGTTGGCTGACCTGTCCGATCGGACAATATTACGCAAGAAAATGGTTTGTTACTTTCGAATAAA"
 length_bp: "74"
 sequence_sha256: "a1e4600197ef0389df3d9229c5246b8dae766e6e74d209663d02da8500637983"
 aliases:
+  - "pRpa unit"
   - "in37"
   - "in14"
 genbank_files:
@@ -22,14 +23,17 @@ genbank_files:
   - "plJAI573.gb"
   - "plJAI616.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "9"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
+
+
 
 
 # pRpa unit

@@ -1,12 +1,12 @@
 ---
 name: "attP2"
 id: "pmid-39317847/OTHER-001"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `attP2` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `attP2` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `attP2` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
-resources_tab: "other"
+resources_tab: "cds"
 sequence: "GCTCATGTATGTGTCTACGCGAGATTCTCGCCCGAGAACTTCTGCAAGGCACTGCTCTTGGCT"
 length_bp: "63"
 sequence_sha256: "499cb974e0a61a8cc0a9148d22c7dcc5e7678e9e1ca41b28974ea6dbb77c4aa9"
@@ -38,14 +38,17 @@ genbank_files:
   - "plJAI611.gb"
   - "plJAI627.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "25"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
+
+
 
 
 # attP2
