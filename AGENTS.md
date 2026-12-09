@@ -10,16 +10,23 @@ You maintain the SBKS2 LLM wiki: a paper-scoped library of Markdown pages with Y
 
 ## Source priority
 
-When facts conflict or when choosing what to trust for names, roles, biology, and relationships, use this order:
+When facts conflict or when choosing what to trust for **names, roles, descriptions, and relationships**, use this order (supplemental occupies the top three tiers):
 
-1. **Supplemental** — `raw/pmid-<PMID>/text/supplemental.md`, supplemental-derived captions in `text/figure_captions.md` / `text/table_captions.md`
-2. **Paper** — `raw/pmid-<PMID>/text/paper.md` and main-text captions
-3. **GenBank** — `raw/pmid-<PMID>/zenodo-*/` `.gb` files and `raw/pmid-<PMID>/inventory/`
-4. **Other** — Addgene, Zenodo record metadata, external links, etc.
+1. **Supplemental tables** — e.g. Supplementary Tables 1–11 in `raw/pmid-<PMID>/text/supplemental.md` (especially part name/sequence tables)
+2. **Supplemental figures / captions / datasheets** — gate/subcircuit datasheets and supplemental figure captions
+3. **Supplemental methods** — construction/characterization details in the supplement
+4. **Paper main text** — `raw/pmid-<PMID>/text/paper.md` and main-text captions (supporting only)
+5. **Other** — Addgene metadata, Zenodo record metadata, external links, etc.
 
-### Sequence exception
+### GenBank = confirmation only
 
-**Nucleic acid sequence strings** (and their `sequence_sha256` / lengths derived from them) must come from GenBank / inventory (priority 3), not from OCR or transcribed PDF text. If supplemental/paper name a part but no GenBank sequence is available, leave `sequence` empty and add a flag.
+**GenBank / inventory are not a naming authority.** Use `raw/pmid-<PMID>/zenodo-*/` `.gb` files and `inventory/` only to:
+
+- confirm that a supplemental (or paper) part sequence exists in the deposited constructs
+- supply/verify `sequence` / `sequence_sha256` / length when matching a named supplemental part
+- keep GenBank `/label` values as **aliases**, never as the primary `name` when a supplemental name exists
+
+If supplemental names a part but no confirming GenBank sequence match is found, keep the supplemental name and leave `sequence` empty with a `genbank-unconfirmed` flag (do not invent DNA).
 
 ## Paper independence
 

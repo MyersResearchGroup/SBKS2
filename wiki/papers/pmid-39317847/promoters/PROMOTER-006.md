@@ -1,8 +1,8 @@
 ---
-name: "in114"
+name: "PhlF"
 id: "pmid-39317847/PROMOTER-006"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: in76, pPhlF, in126, in2, in27, in1."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `PhlF` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `PhlF` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `PhlF` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: in76, pPhlF, in126, in2, in27, in1."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
@@ -11,6 +11,7 @@ sequence: "AACGATCGTTGGCTGCGACGTACGGTGGAATCTGATTCGTTACCAATTGACATGATACGAAACGTACCG
 length_bp: "81"
 sequence_sha256: "aad5fe47d18c09f8630ffa5f5a3ea1f04297da95ba113c67b4eae57919895701"
 aliases:
+  - "in114"
   - "in76"
   - "pPhlF"
   - "in126"
@@ -34,14 +35,17 @@ genbank_files:
   - "plJAI627.gb"
   - "plJAI628.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "23"
 genbank_feature_types:
   - "misc_feature"
   - "promoter"
 ---
+
+
+
 
 
 # in114

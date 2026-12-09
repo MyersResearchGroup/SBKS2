@@ -1,8 +1,8 @@
 ---
 name: "SarJ"
 id: "pmid-39317847/OTHER-053"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `SarJ` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `SarJ` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `SarJ` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
@@ -55,14 +55,17 @@ genbank_files:
   - "plJAI628.gb"
   - "plJAI652.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "42"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
+
+
 
 
 # SarJ

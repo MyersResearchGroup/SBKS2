@@ -1,12 +1,12 @@
 ---
 name: "DT86"
 id: "pmid-39317847/OTHER-014"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `DT86` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `DT86` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `DT86` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
-resources_tab: "other"
+resources_tab: "terminator"
 sequence: "TAATCATTCTTAGCGTGACCGGGAAGTCGGTCACGCTACCTCTTCTGAAGAAACAGCAAACAATCCAAAACGCCGCGTTCAGCGGCGTTTTTTCTGCTTTTCT"
 length_bp: "103"
 sequence_sha256: "2b26513f6ca3cab27003c098909f4275c7d736bfafbacdeadeeacd81278dddcf"
@@ -26,14 +26,17 @@ genbank_files:
   - "plJAI604.gb"
   - "plJAI605.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "13"
 genbank_feature_types:
   - "misc_feature"
 role: "misc_feature"
 ---
+
+
+
 
 
 # DT86

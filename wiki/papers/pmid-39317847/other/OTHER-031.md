@@ -1,12 +1,12 @@
 ---
 name: "oriT"
 id: "pmid-39317847/OTHER-031"
-description: "Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: rep_origin."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `oriT` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `oriT` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `oriT` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived other feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: rep_origin."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
-resources_tab: "other"
+resources_tab: "cds"
 sequence: "AGCTTATCGGCCAGCCTCGCAGAGCAGGATTCCCGTTGAGCACCGCCAGGTGCGAATAAGGGACAGTGAAGAAGGAACACCCGCTCGCGGGTGGGCCTACTTCACCTATCCTGCCCGGCTGACGCCGTTGGATACACCAAGGAAAGTCTACACGAACCCTTTGGCAAAATCCTGTATATCGTGCGAAAAAGGATGGATATACCGAAAAAATCGCTATAATGACCCCGAAGCAGGGTTATGCAGCGGAAAGTATACCTTAA"
 length_bp: "260"
 sequence_sha256: "f621f1a9c859a213717236548166a4b98264769f25194e52df4bd41d6ecc20b6"
@@ -75,14 +75,17 @@ genbank_files:
   - "plJAI652.gb"
   - "plJAI667.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "62"
 genbank_feature_types:
   - "rep_origin"
 role: "rep_origin"
 ---
+
+
+
 
 
 # oriT

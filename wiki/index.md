@@ -9,52 +9,71 @@ Catalog of SBKS2 wiki pages. Updated on each ingest.
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-002 | AmpR promoter | papers/pmid-39317847/promoters/PROMOTER-002.md | 75c90811bec2… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-003 | AmpR promoter | papers/pmid-39317847/promoters/PROMOTER-003.md | cc1134a78260… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-004 | araBAD promoter | papers/pmid-39317847/promoters/PROMOTER-004.md | 1d0f30e3d817… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-005 | in108 | papers/pmid-39317847/promoters/PROMOTER-005.md | d73ee3da3268… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-006 | in114 | papers/pmid-39317847/promoters/PROMOTER-006.md | aad5fe47d18c… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-005 | LuxB | papers/pmid-39317847/promoters/PROMOTER-005.md | d73ee3da3268… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-006 | PhlF | papers/pmid-39317847/promoters/PROMOTER-006.md | aad5fe47d18c… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-007 | J23100 | papers/pmid-39317847/promoters/PROMOTER-007.md | b95f3c791655… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-008 | p933W | papers/pmid-39317847/promoters/PROMOTER-008.md | cab17cb90f8e… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-008 | PJR7 | papers/pmid-39317847/promoters/PROMOTER-008.md | cab17cb90f8e… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-009 | Pc promoter | papers/pmid-39317847/promoters/PROMOTER-009.md | 277f38bdc24a… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-010 | Pcon promoter | papers/pmid-39317847/promoters/PROMOTER-010.md | 4ea7a49fadd6… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-011 | Pe supposedly | papers/pmid-39317847/promoters/PROMOTER-011.md | 15b89a569474… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-012 | pLambda | papers/pmid-39317847/promoters/PROMOTER-012.md | 0b0e4b02a10f… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-013 | pLuxTA | papers/pmid-39317847/promoters/PROMOTER-013.md | f904af048aeb… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-013 | Lux*TA | papers/pmid-39317847/promoters/PROMOTER-013.md | f904af048aeb… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-014 | pM; putative maintenance promoter for cI | papers/pmid-39317847/promoters/PROMOTER-014.md | 147b62ac683c… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-015 | pP2 | papers/pmid-39317847/promoters/PROMOTER-015.md | 95a6f96e61b6… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-016 | pP22 | papers/pmid-39317847/promoters/PROMOTER-016.md | 110e115d1d8d… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-017 | pP2hd | papers/pmid-39317847/promoters/PROMOTER-017.md | 50a9c5db85a5… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-015 | PJR9 | papers/pmid-39317847/promoters/PROMOTER-015.md | 95a6f96e61b6… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-016 | PJR2 | papers/pmid-39317847/promoters/PROMOTER-016.md | 110e115d1d8d… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-017 | PJR8 | papers/pmid-39317847/promoters/PROMOTER-017.md | 50a9c5db85a5… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-018 | Pr | papers/pmid-39317847/promoters/PROMOTER-018.md | b3cb729c990d… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-019 | pR1t | papers/pmid-39317847/promoters/PROMOTER-019.md | fbe75c3f6e9e… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-019 | PJR4 | papers/pmid-39317847/promoters/PROMOTER-019.md | fbe75c3f6e9e… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-020 | pR; putative major rightward promoter | papers/pmid-39317847/promoters/PROMOTER-020.md | 26dda02ab8aa… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-021 | pTet promoter | papers/pmid-39317847/promoters/PROMOTER-021.md | 8a5cd3af8bc4… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-022 | pTP901 | papers/pmid-39317847/promoters/PROMOTER-022.md | 286db31ee8e8… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-023 | pVanCC | papers/pmid-39317847/promoters/PROMOTER-023.md | 139578a0b9b5… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-024 | pWphi (Pr218) | papers/pmid-39317847/promoters/PROMOTER-024.md | 601775788151… |
-| pmid-39317847 | promoter | pmid-39317847/PROMOTER-025 | R0 input | papers/pmid-39317847/promoters/PROMOTER-025.md | 85ef93cf7b66… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-023 | VanCC | papers/pmid-39317847/promoters/PROMOTER-023.md | 139578a0b9b5… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-024 | PJR11 | papers/pmid-39317847/promoters/PROMOTER-024.md | 601775788151… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-025 | CymRC | papers/pmid-39317847/promoters/PROMOTER-025.md | 85ef93cf7b66… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-026 | tac promoter | papers/pmid-39317847/promoters/PROMOTER-026.md | 54933d0cd250… |
 | pmid-39317847 | promoter | pmid-39317847/PROMOTER-027 | Wphi Pe supposedly | papers/pmid-39317847/promoters/PROMOTER-027.md | 7760b20229b3… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-028 | PJR1 | papers/pmid-39317847/promoters/PROMOTER-028.md | a1ec5d8e3b8e… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-029 | PJR3 | papers/pmid-39317847/promoters/PROMOTER-029.md | da6f304017b1… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-030 | Bad | papers/pmid-39317847/promoters/PROMOTER-030.md | f9daeddc4183… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-031 | Cin | papers/pmid-39317847/promoters/PROMOTER-031.md | d6129405d482… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-032 | Tac | papers/pmid-39317847/promoters/PROMOTER-032.md | b10faf15227c… |
+| pmid-39317847 | promoter | pmid-39317847/PROMOTER-033 | Tet | papers/pmid-39317847/promoters/PROMOTER-033.md | e41d70698153… |
 | pmid-39317847 | rbs | pmid-39317847/RBS-001 | Shine-Dalgarno sequence | papers/pmid-39317847/rbs/RBS-001.md | 632046b5bb7c… |
 | pmid-39317847 | rbs | pmid-39317847/RBS-002 | strong bacterial ribosome binding site (Elowitz and Leibler, 2000) | papers/pmid-39317847/rbs/RBS-002.md | c13f21d5d214… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-003 | Rj13 | papers/pmid-39317847/rbs/RBS-003.md | c82846e645c0… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-004 | Rj14 | papers/pmid-39317847/rbs/RBS-004.md | 0db171e58d1f… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-005 | Rj21 | papers/pmid-39317847/rbs/RBS-005.md | 66de879986a1… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-006 | Rj31 | papers/pmid-39317847/rbs/RBS-006.md | 599dbb63e991… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-007 | Rj41 | papers/pmid-39317847/rbs/RBS-007.md | c29016f3e8d0… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-008 | Rj72 | papers/pmid-39317847/rbs/RBS-008.md | f4976a92caed… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-009 | Rj81 | papers/pmid-39317847/rbs/RBS-009.md | caab06bbc353… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-010 | Rj91 | papers/pmid-39317847/rbs/RBS-010.md | f77637bfac12… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-011 | Rj92 | papers/pmid-39317847/rbs/RBS-011.md | d1e53933e99c… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-012 | Rj111 | papers/pmid-39317847/rbs/RBS-012.md | a8a0fb7c83c8… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-013 | CHRBS3t | papers/pmid-39317847/rbs/RBS-013.md | 5302da9c5624… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-014 | RBS640 | papers/pmid-39317847/rbs/RBS-014.md | b08d8e85141c… |
+| pmid-39317847 | rbs | pmid-39317847/RBS-015 | B0034 | papers/pmid-39317847/rbs/RBS-015.md | 2fdd871ded1f… |
 | pmid-39317847 | cds | pmid-39317847/CDS-001 | 22_cinI_S- | papers/pmid-39317847/cds/CDS-001.md | 3c47fec8cc90… |
 | pmid-39317847 | cds | pmid-39317847/CDS-002 | 22_cinI_S- | papers/pmid-39317847/cds/CDS-002.md | 559aead08264… |
-| pmid-39317847 | cds | pmid-39317847/CDS-003 | 22_cinI_S- | papers/pmid-39317847/cds/CDS-003.md | 5734e52f7594… |
-| pmid-39317847 | cds | pmid-39317847/CDS-004 | 23_luxI_S- | papers/pmid-39317847/cds/CDS-004.md | b0e95fad3eae… |
+| pmid-39317847 | cds | pmid-39317847/CDS-003 | cinI | papers/pmid-39317847/cds/CDS-003.md | 5734e52f7594… |
+| pmid-39317847 | cds | pmid-39317847/CDS-004 | luxI | papers/pmid-39317847/cds/CDS-004.md | b0e95fad3eae… |
 | pmid-39317847 | cds | pmid-39317847/CDS-005 | 805_J100 RB33 rpaMI2b_AE | papers/pmid-39317847/cds/CDS-005.md | 20548cb4a624… |
-| pmid-39317847 | cds | pmid-39317847/CDS-006 | 933W cI | papers/pmid-39317847/cds/CDS-006.md | 5014300e5809… |
+| pmid-39317847 | cds | pmid-39317847/CDS-006 | PJR7 | papers/pmid-39317847/cds/CDS-006.md | 5014300e5809… |
 | pmid-39317847 | cds | pmid-39317847/CDS-007 | _RepA E93V, pSC101 replication protein var1 | papers/pmid-39317847/cds/CDS-007.md | 3ecee3ac30e3… |
 | pmid-39317847 | cds | pmid-39317847/CDS-008 | _RepA, pSC101 replication protein | papers/pmid-39317847/cds/CDS-008.md | 10cacdc0c17e… |
 | pmid-39317847 | cds | pmid-39317847/CDS-009 | beta lactamase | papers/pmid-39317847/cds/CDS-009.md | 93e0a9634ec0… |
-| pmid-39317847 | cds | pmid-39317847/CDS-010 | beta lactamase | papers/pmid-39317847/cds/CDS-010.md | c529b02a7216… |
+| pmid-39317847 | cds | pmid-39317847/CDS-010 | ampR | papers/pmid-39317847/cds/CDS-010.md | c529b02a7216… |
 | pmid-39317847 | cds | pmid-39317847/CDS-011 | beta lactamase | papers/pmid-39317847/cds/CDS-011.md | c836635daa09… |
 | pmid-39317847 | cds | pmid-39317847/CDS-012 | cI | papers/pmid-39317847/cds/CDS-012.md | a51dec784e51… |
 | pmid-39317847 | cds | pmid-39317847/CDS-013 | CinI | papers/pmid-39317847/cds/CDS-013.md | fa294bca87d9… |
-| pmid-39317847 | cds | pmid-39317847/CDS-014 | genR | papers/pmid-39317847/cds/CDS-014.md | f409b004580c… |
-| pmid-39317847 | cds | pmid-39317847/CDS-015 | KanR | papers/pmid-39317847/cds/CDS-015.md | 376f23611bd9… |
+| pmid-39317847 | cds | pmid-39317847/CDS-014 | gmR | papers/pmid-39317847/cds/CDS-014.md | f409b004580c… |
+| pmid-39317847 | cds | pmid-39317847/CDS-015 | kanR | papers/pmid-39317847/cds/CDS-015.md | 376f23611bd9… |
 | pmid-39317847 | cds | pmid-39317847/CDS-016 | KanR | papers/pmid-39317847/cds/CDS-016.md | d954ae37e6b0… |
-| pmid-39317847 | cds | pmid-39317847/CDS-017 | mRFP1 | papers/pmid-39317847/cds/CDS-017.md | 8d174569e01d… |
-| pmid-39317847 | cds | pmid-39317847/CDS-018 | mTagBFP2* | papers/pmid-39317847/cds/CDS-018.md | e50b05d26376… |
+| pmid-39317847 | cds | pmid-39317847/CDS-017 | rfp | papers/pmid-39317847/cds/CDS-017.md | 8d174569e01d… |
+| pmid-39317847 | cds | pmid-39317847/CDS-018 | bfp | papers/pmid-39317847/cds/CDS-018.md | e50b05d26376… |
 | pmid-39317847 | cds | pmid-39317847/CDS-019 | oAJM.479 | papers/pmid-39317847/cds/CDS-019.md | 69126cc1893f… |
 | pmid-39317847 | cds | pmid-39317847/CDS-020 | P22 | papers/pmid-39317847/cds/CDS-020.md | 09ff818fe1f5… |
-| pmid-39317847 | cds | pmid-39317847/CDS-021 | P2hd | papers/pmid-39317847/cds/CDS-021.md | 5ed8b3e6abb8… |
+| pmid-39317847 | cds | pmid-39317847/CDS-021 | PJR8 | papers/pmid-39317847/cds/CDS-021.md | 5ed8b3e6abb8… |
 | pmid-39317847 | cds | pmid-39317847/CDS-022 | phlA | papers/pmid-39317847/cds/CDS-022.md | 86d92e7f4eb9… |
 | pmid-39317847 | cds | pmid-39317847/CDS-023 | phlB | papers/pmid-39317847/cds/CDS-023.md | cf6f90861595… |
 | pmid-39317847 | cds | pmid-39317847/CDS-024 | phlC | papers/pmid-39317847/cds/CDS-024.md | 97d484f2ae3d… |
@@ -62,15 +81,19 @@ Catalog of SBKS2 wiki pages. Updated on each ingest.
 | pmid-39317847 | cds | pmid-39317847/CDS-026 | rpaI_S- | papers/pmid-39317847/cds/CDS-026.md | 0f4377c6aafc… |
 | pmid-39317847 | cds | pmid-39317847/CDS-027 | rpaL(4cl2nt) | papers/pmid-39317847/cds/CDS-027.md | cfeb63498548… |
 | pmid-39317847 | cds | pmid-39317847/CDS-028 | rpaR-AM_S- | papers/pmid-39317847/cds/CDS-028.md | c1df89228261… |
-| pmid-39317847 | cds | pmid-39317847/CDS-029 | rro | papers/pmid-39317847/cds/CDS-029.md | 932c0a31b3ad… |
-| pmid-39317847 | cds | pmid-39317847/CDS-030 | tal-S | papers/pmid-39317847/cds/CDS-030.md | 2bb6a50c82c0… |
+| pmid-39317847 | cds | pmid-39317847/CDS-029 | PJR4 | papers/pmid-39317847/cds/CDS-029.md | 932c0a31b3ad… |
+| pmid-39317847 | cds | pmid-39317847/CDS-030 | talS | papers/pmid-39317847/cds/CDS-030.md | 2bb6a50c82c0… |
 | pmid-39317847 | cds | pmid-39317847/CDS-031 | tal-S- | papers/pmid-39317847/cds/CDS-031.md | a2d652da3a23… |
 | pmid-39317847 | cds | pmid-39317847/CDS-032 | TcR | papers/pmid-39317847/cds/CDS-032.md | 40dabd762722… |
-| pmid-39317847 | cds | pmid-39317847/CDS-033 | TcR | papers/pmid-39317847/cds/CDS-033.md | 97aba12d4f94… |
-| pmid-39317847 | cds | pmid-39317847/CDS-034 | TP901 cI (idt codon optimized) | papers/pmid-39317847/cds/CDS-034.md | 9c6627aa2d7f… |
-| pmid-39317847 | cds | pmid-39317847/CDS-035 | vir22 deletion/insertion | papers/pmid-39317847/cds/CDS-035.md | 446b9b852a98… |
-| pmid-39317847 | cds | pmid-39317847/CDS-036 | Wphi C repressor | papers/pmid-39317847/cds/CDS-036.md | 1c0b549dfba7… |
-| pmid-39317847 | cds | pmid-39317847/CDS-037 | YFP-LVA | papers/pmid-39317847/cds/CDS-037.md | 8c51f98cdc6b… |
+| pmid-39317847 | cds | pmid-39317847/CDS-033 | tetA | papers/pmid-39317847/cds/CDS-033.md | 97aba12d4f94… |
+| pmid-39317847 | cds | pmid-39317847/CDS-034 | PJR3 | papers/pmid-39317847/cds/CDS-034.md | 9c6627aa2d7f… |
+| pmid-39317847 | cds | pmid-39317847/CDS-035 | PJR9 | papers/pmid-39317847/cds/CDS-035.md | 446b9b852a98… |
+| pmid-39317847 | cds | pmid-39317847/CDS-036 | PJR11 | papers/pmid-39317847/cds/CDS-036.md | 1c0b549dfba7… |
+| pmid-39317847 | cds | pmid-39317847/CDS-037 | yfp | papers/pmid-39317847/cds/CDS-037.md | 8c51f98cdc6b… |
+| pmid-39317847 | cds | pmid-39317847/CDS-038 | rpaRAM | papers/pmid-39317847/cds/CDS-038.md | eeac36438b18… |
+| pmid-39317847 | cds | pmid-39317847/CDS-039 | rpaI | papers/pmid-39317847/cds/CDS-039.md | cedffc5d9b4a… |
+| pmid-39317847 | cds | pmid-39317847/CDS-040 | rpaL | papers/pmid-39317847/cds/CDS-040.md | 18a1905ddd76… |
+| pmid-39317847 | cds | pmid-39317847/CDS-041 | phlD | papers/pmid-39317847/cds/CDS-041.md | 9b2e44a9c559… |
 | pmid-39317847 | terminator | pmid-39317847/TERMINATOR-001 | DT65 | papers/pmid-39317847/terminators/TERMINATOR-001.md | 785f855dd82b… |
 | pmid-39317847 | terminator | pmid-39317847/TERMINATOR-002 | DT65 | papers/pmid-39317847/terminators/TERMINATOR-002.md | 7f028a03ed6e… |
 | pmid-39317847 | terminator | pmid-39317847/TERMINATOR-003 | DT82 | papers/pmid-39317847/terminators/TERMINATOR-003.md | 299f24bd67b2… |
@@ -81,18 +104,22 @@ Catalog of SBKS2 wiki pages. Updated on each ingest.
 | pmid-39317847 | terminator | pmid-39317847/TERMINATOR-008 | rrnB T1 terminator | papers/pmid-39317847/terminators/TERMINATOR-008.md | 094de0919984… |
 | pmid-39317847 | terminator | pmid-39317847/TERMINATOR-009 | T7Te terminator | papers/pmid-39317847/terminators/TERMINATOR-009.md | 4a44983c7a6a… |
 | pmid-39317847 | terminator | pmid-39317847/TERMINATOR-010 | terminator (ilv GEDA) | papers/pmid-39317847/terminators/TERMINATOR-010.md | 72a223a6a920… |
-| pmid-39317847 | terminator | pmid-39317847/TERMINATOR-011 | terminator (M13 central) | papers/pmid-39317847/terminators/TERMINATOR-011.md | 2e4c821c53e2… |
+| pmid-39317847 | terminator | pmid-39317847/TERMINATOR-011 | M13 | papers/pmid-39317847/terminators/TERMINATOR-011.md | 2e4c821c53e2… |
 | pmid-39317847 | terminator | pmid-39317847/TERMINATOR-012 | terminator (rpoC) | papers/pmid-39317847/terminators/TERMINATOR-012.md | 5aa8d8e379cc… |
+| pmid-39317847 | terminator | pmid-39317847/TERMINATOR-013 | ilvGEDA | papers/pmid-39317847/terminators/TERMINATOR-013.md | e240bc4bc0fa… |
+| pmid-39317847 | terminator | pmid-39317847/TERMINATOR-014 | rpoC | papers/pmid-39317847/terminators/TERMINATOR-014.md | a9a66eb68b60… |
+| pmid-39317847 | terminator | pmid-39317847/TERMINATOR-015 | ECK120029600 | papers/pmid-39317847/terminators/TERMINATOR-015.md | a649ca6c1fa2… |
+| pmid-39317847 | terminator | pmid-39317847/TERMINATOR-016 | rrnB | papers/pmid-39317847/terminators/TERMINATOR-016.md | ee36a0e5a453… |
 | pmid-39317847 | ncrna | pmid-39317847/NCRNA-001 | sTRSV HHRz | papers/pmid-39317847/ncrna/NCRNA-001.md | 7e4779818b9d… |
 | pmid-39317847 | other | pmid-39317847/OTHER-001 | attP2 | papers/pmid-39317847/other/OTHER-001.md | 499cb974e0a6… |
-| pmid-39317847 | other | pmid-39317847/OTHER-002 | attP5 site | papers/pmid-39317847/other/OTHER-002.md | b70c80951a9c… |
-| pmid-39317847 | other | pmid-39317847/OTHER-003 | attp7 | papers/pmid-39317847/other/OTHER-003.md | 1c0c80f30117… |
+| pmid-39317847 | other | pmid-39317847/OTHER-002 | attP5 | papers/pmid-39317847/other/OTHER-002.md | b70c80951a9c… |
+| pmid-39317847 | other | pmid-39317847/OTHER-003 | attP7 | papers/pmid-39317847/other/OTHER-003.md | 1c0c80f30117… |
 | pmid-39317847 | other | pmid-39317847/OTHER-004 | BydvJ | papers/pmid-39317847/other/OTHER-004.md | 2a5920e711cd… |
 | pmid-39317847 | other | pmid-39317847/OTHER-005 | C | papers/pmid-39317847/other/OTHER-005.md | e60566fe858a… |
 | pmid-39317847 | other | pmid-39317847/OTHER-006 | C2 repressor binding site | papers/pmid-39317847/other/OTHER-006.md | ab5dfef6a6f5… |
 | pmid-39317847 | other | pmid-39317847/OTHER-007 | CHRBS3 | papers/pmid-39317847/other/OTHER-007.md | 5e989155af74… |
 | pmid-39317847 | other | pmid-39317847/OTHER-008 | CHRBS3 | papers/pmid-39317847/other/OTHER-008.md | e08bca179e0f… |
-| pmid-39317847 | other | pmid-39317847/OTHER-009 | CHRBS3b | papers/pmid-39317847/other/OTHER-009.md | 922251c70f0d… |
+| pmid-39317847 | other | pmid-39317847/OTHER-009 | CHRBS3c | papers/pmid-39317847/other/OTHER-009.md | 922251c70f0d… |
 | pmid-39317847 | other | pmid-39317847/OTHER-010 | CuO | papers/pmid-39317847/other/OTHER-010.md | a6f292503b59… |
 | pmid-39317847 | other | pmid-39317847/OTHER-011 | DT19 | papers/pmid-39317847/other/OTHER-011.md | b8ce94f9594a… |
 | pmid-39317847 | other | pmid-39317847/OTHER-012 | DT36 | papers/pmid-39317847/other/OTHER-012.md | 228834167d02… |
@@ -102,29 +129,28 @@ Catalog of SBKS2 wiki pages. Updated on each ingest.
 | pmid-39317847 | other | pmid-39317847/OTHER-016 | FRT | papers/pmid-39317847/other/OTHER-016.md | fe02c293bdb6… |
 | pmid-39317847 | other | pmid-39317847/OTHER-017 | gblock 35 | papers/pmid-39317847/other/OTHER-017.md | 6cf20422dd8e… |
 | pmid-39317847 | other | pmid-39317847/OTHER-018 | gblock 36 | papers/pmid-39317847/other/OTHER-018.md | 5f4a97174b51… |
-| pmid-39317847 | other | pmid-39317847/OTHER-019 | in1 | papers/pmid-39317847/other/OTHER-019.md | b10faf15227c… |
 | pmid-39317847 | other | pmid-39317847/OTHER-020 | incP origin of transfer | papers/pmid-39317847/other/OTHER-020.md | bcd71af6049b… |
 | pmid-39317847 | other | pmid-39317847/OTHER-021 | insulator (RiboJ) | papers/pmid-39317847/other/OTHER-021.md | 2d7624f32926… |
 | pmid-39317847 | other | pmid-39317847/OTHER-022 | insulator (RiboJ) | papers/pmid-39317847/other/OTHER-022.md | 33d503a80224… |
-| pmid-39317847 | other | pmid-39317847/OTHER-023 | insulator (RiboJ) | papers/pmid-39317847/other/OTHER-023.md | 68258621671c… |
+| pmid-39317847 | other | pmid-39317847/OTHER-023 | RiboJ | papers/pmid-39317847/other/OTHER-023.md | 68258621671c… |
 | pmid-39317847 | other | pmid-39317847/OTHER-024 | insulator (RiboJ) | papers/pmid-39317847/other/OTHER-024.md | ba2139eca4c1… |
 | pmid-39317847 | other | pmid-39317847/OTHER-025 | J116 RiboB33 rpaI2L_AE | papers/pmid-39317847/other/OTHER-025.md | 89a5037db317… |
 | pmid-39317847 | other | pmid-39317847/OTHER-026 | MCS | papers/pmid-39317847/other/OTHER-026.md | 141640768b15… |
-| pmid-39317847 | other | pmid-39317847/OTHER-027 | more stringent p15A | papers/pmid-39317847/other/OTHER-027.md | 87c3586d1137… |
+| pmid-39317847 | other | pmid-39317847/OTHER-027 | p15a | papers/pmid-39317847/other/OTHER-027.md | 87c3586d1137… |
 | pmid-39317847 | other | pmid-39317847/OTHER-028 | multiple hairpins | papers/pmid-39317847/other/OTHER-028.md | 79c75c7230b8… |
 | pmid-39317847 | other | pmid-39317847/OTHER-029 | oAJM.005 | papers/pmid-39317847/other/OTHER-029.md | a4c3f47e44a8… |
-| pmid-39317847 | other | pmid-39317847/OTHER-030 | oAJM.005 | papers/pmid-39317847/other/OTHER-030.md | dd188e87ca7e… |
+| pmid-39317847 | other | pmid-39317847/OTHER-030 | B0064 | papers/pmid-39317847/other/OTHER-030.md | dd188e87ca7e… |
 | pmid-39317847 | other | pmid-39317847/OTHER-031 | oriT | papers/pmid-39317847/other/OTHER-031.md | f621f1a9c859… |
 | pmid-39317847 | other | pmid-39317847/OTHER-032 | p15A ori | papers/pmid-39317847/other/OTHER-032.md | 17ecde5e4e47… |
 | pmid-39317847 | other | pmid-39317847/OTHER-033 | pCin unit | papers/pmid-39317847/other/OTHER-033.md | f778cef6b0b9… |
 | pmid-39317847 | other | pmid-39317847/OTHER-034 | PlmJ | papers/pmid-39317847/other/OTHER-034.md | cae3a52c5feb… |
 | pmid-39317847 | other | pmid-39317847/OTHER-035 | pOR10 ori Seq - F | papers/pmid-39317847/other/OTHER-035.md | 07af7df4e55a… |
-| pmid-39317847 | other | pmid-39317847/OTHER-036 | pRpa unit | papers/pmid-39317847/other/OTHER-036.md | a1e4600197ef… |
+| pmid-39317847 | other | pmid-39317847/OTHER-036 | Rpa*A | papers/pmid-39317847/other/OTHER-036.md | a1e4600197ef… |
 | pmid-39317847 | other | pmid-39317847/OTHER-037 | pSC101 origin | papers/pmid-39317847/other/OTHER-037.md | 95fb231741bc… |
 | pmid-39317847 | other | pmid-39317847/OTHER-038 | pSC101 origin var1 | papers/pmid-39317847/other/OTHER-038.md | 725d16539ff9… |
 | pmid-39317847 | other | pmid-39317847/OTHER-039 | pTac Minimal Promoter | papers/pmid-39317847/other/OTHER-039.md | 970e2cdd6f9c… |
 | pmid-39317847 | other | pmid-39317847/OTHER-040 | R6K gamma ori | papers/pmid-39317847/other/OTHER-040.md | 3d6699010d44… |
-| pmid-39317847 | other | pmid-39317847/OTHER-041 | R6K ori | papers/pmid-39317847/other/OTHER-041.md | 16611e33b536… |
+| pmid-39317847 | other | pmid-39317847/OTHER-041 | R6K | papers/pmid-39317847/other/OTHER-041.md | 16611e33b536… |
 | pmid-39317847 | other | pmid-39317847/OTHER-042 | RBS | papers/pmid-39317847/other/OTHER-042.md | 30b5cf3cd9b6… |
 | pmid-39317847 | other | pmid-39317847/OTHER-043 | Ret0 | papers/pmid-39317847/other/OTHER-043.md | 48adc9d975da… |
 | pmid-39317847 | other | pmid-39317847/OTHER-044 | RiboJ10 | papers/pmid-39317847/other/OTHER-044.md | 52ad5f19e3ce… |
@@ -133,15 +159,14 @@ Catalog of SBKS2 wiki pages. Updated on each ingest.
 | pmid-39317847 | other | pmid-39317847/OTHER-047 | RiboJ60 | papers/pmid-39317847/other/OTHER-047.md | 04c692a5426b… |
 | pmid-39317847 | other | pmid-39317847/OTHER-048 | RiboJ64 | papers/pmid-39317847/other/OTHER-048.md | c655cc9f71f9… |
 | pmid-39317847 | other | pmid-39317847/OTHER-049 | ribozyme (AraJ) | papers/pmid-39317847/other/OTHER-049.md | 94bf2ac70f9c… |
-| pmid-39317847 | other | pmid-39317847/OTHER-050 | ribozyme (RiboJ69) | papers/pmid-39317847/other/OTHER-050.md | 68f76e4c82ad… |
-| pmid-39317847 | other | pmid-39317847/OTHER-051 | ribozyme (RiboJ71) | papers/pmid-39317847/other/OTHER-051.md | 3420f99ddb8e… |
+| pmid-39317847 | other | pmid-39317847/OTHER-050 | RiboJ69 | papers/pmid-39317847/other/OTHER-050.md | 68f76e4c82ad… |
+| pmid-39317847 | other | pmid-39317847/OTHER-051 | RiboJ71 | papers/pmid-39317847/other/OTHER-051.md | 3420f99ddb8e… |
 | pmid-39317847 | other | pmid-39317847/OTHER-052 | RP | papers/pmid-39317847/other/OTHER-052.md | edc8ad686654… |
 | pmid-39317847 | other | pmid-39317847/OTHER-053 | SarJ | papers/pmid-39317847/other/OTHER-053.md | 4f4620569662… |
 | pmid-39317847 | other | pmid-39317847/OTHER-054 | SccJ | papers/pmid-39317847/other/OTHER-054.md | 5a581ee08976… |
-| pmid-39317847 | other | pmid-39317847/OTHER-055 | t0 | papers/pmid-39317847/other/OTHER-055.md | e41d70698153… |
 | pmid-39317847 | other | pmid-39317847/OTHER-056 | ter E_B0015 | papers/pmid-39317847/other/OTHER-056.md | 52595a486ee0… |
-| pmid-39317847 | other | pmid-39317847/OTHER-057 | ter E_B0015 | papers/pmid-39317847/other/OTHER-057.md | 696c73e5a7a8… |
-| pmid-39317847 | other | pmid-39317847/OTHER-058 | ter H_ECK120010850 | papers/pmid-39317847/other/OTHER-058.md | 5edb7240c9a6… |
+| pmid-39317847 | other | pmid-39317847/OTHER-057 | B0015 | papers/pmid-39317847/other/OTHER-057.md | 696c73e5a7a8… |
+| pmid-39317847 | other | pmid-39317847/OTHER-058 | ECK120010850 | papers/pmid-39317847/other/OTHER-058.md | 5edb7240c9a6… |
 | pmid-39317847 | other | pmid-39317847/OTHER-059 | terminator (ECK120029600) | papers/pmid-39317847/other/OTHER-059.md | c89747788ee5… |
 | pmid-39317847 | other | pmid-39317847/OTHER-060 | tetA | papers/pmid-39317847/other/OTHER-060.md | be62383da8e1… |
 | pmid-39317847 | other | pmid-39317847/OTHER-061 | tetA | papers/pmid-39317847/other/OTHER-061.md | f73d79dc6d49… |

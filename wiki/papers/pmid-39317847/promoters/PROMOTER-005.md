@@ -1,8 +1,8 @@
 ---
-name: "in108"
+name: "LuxB"
 id: "pmid-39317847/PROMOTER-005"
-description: "Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: in67, pLuxB, in111, in11, in37."
-data_source: "Zenodo 10.5281/zenodo.13247698"
+description: "Named `LuxB` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `LuxB` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Named `LuxB` from Supplemental Table 11. Sequence confirmed in Zenodo GenBank/inventory. Inventory-derived promoter feature from Zenodo GenBank for PMID 39317847. GenBank feature types observed: misc_feature, promoter. Also annotated as: in67, pLuxB, in111, in11, in37."
+data_source: "Supplemental Table 11 (PMID 39317847); GenBank-confirmed sequence"
 pubmed_id: "39317847"
 doi: "10.1038/s41589-024-01730-1"
 source_organism: "Synthetic"
@@ -11,6 +11,7 @@ sequence: "ACCTGTAGGATCGTACAGGTTTACGCAAGAAAATGGTTTGTTACAGTCGAATAAA"
 length_bp: "55"
 sequence_sha256: "d73ee3da326879423e270ee14ef6f3b682a1b7829758fe75db2aeef28418613a"
 aliases:
+  - "in108"
   - "in67"
   - "pLuxB"
   - "in111"
@@ -31,14 +32,17 @@ genbank_files:
   - "plJAI604.gb"
   - "plJAI616.gb"
 flags:
-  - "inventory-derived"
-  - "narrative-enrichment-pending"
   - "paper-context-linked"
+  - "supplemental-name-primary"
+  - "genbank-confirmed"
 occurrence_count: "21"
 genbank_feature_types:
   - "misc_feature"
   - "promoter"
 ---
+
+
+
 
 
 # in108

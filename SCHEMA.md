@@ -59,6 +59,9 @@ Pilot paper path: `wiki/papers/pmid-39317847/`.
 
 Immutable / derived inputs live under `raw/pmid-<PMID>/` (see that tree’s `metadata.json`). Do not edit raw GenBank or PDFs in place.
 
+**Naming / biology priority:** supplemental tables → supplemental figures/datasheets → supplemental methods → paper main text.  
+**GenBank / inventory:** confirmation of sequences only; GenBank feature labels are aliases when a supplemental name exists.
+
 ## Shared YAML fields (Resources-aligned)
 
 Use these on resource pages unless noted. Map to Resources columns of the same meaning.
